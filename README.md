@@ -64,6 +64,8 @@ All documents are stored as files in [`documents/`](documents/), one folder per 
 
 ## Known gaps
 
+- Draft Budgets 2010-11, 2011-12 and 2014-15: the archived copies return an HTML holding page or an empty file, not the PDF. The rows stay in the manifest and are logged as errors.
+
 - Executive draft budgets 2000-01 to 2007-08 (except Building a Better Scotland 2003-06), and Draft Budgets 2008-09, 2009-10, 2013-14 and 2014-15: the original gov.scot pages are archived or return 404. The Acts for those years are included. Archived copies are likely in the NRS web archive (webarchive.nrscotland.gov.uk).
 - gov.scot serves cloud runners a bot challenge, so `kind=page` entries are fetched with headless Chromium (Playwright). Pages moved to webarchive.nrscotland.gov.uk sit behind a Cloudflare Turnstile check and cannot be fetched automatically.
 - Scottish Budget 2027-28 not yet published (as at 27 November 2026). Add a row to `manifest.csv` when it is.

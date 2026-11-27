@@ -31,7 +31,7 @@ def safe_name(url: str) -> str:
 def download(url: str, dest_dir: Path) -> str:
     dest_dir.mkdir(parents=True, exist_ok=True)
     dest = dest_dir / safe_name(url)
-    if dest.exists() and dest.stat().st_size > 0:
+    if dest.exists() and dest.stat().st_size > 0 and not dest.read_bytes()[:15].lower().startswith((b"<!doctype", b"<html")):
         return f"exists:{dest.relative_to(ROOT)}"
     r = session.get(url, timeout=120)
     if r.status_code == 202 or not r.content:
@@ -42,6 +42,8 @@ def download(url: str, dest_dir: Path) -> str:
     else:
         r.raise_for_status()
         content = r.content
+    if not content:
+        raise RuntimeError("empty response")
     if content[:15].lower().startswith((b"<!doctype", b"<html")):
         raise RuntimeError("got HTML, not a document")
     if not dest.suffix:
