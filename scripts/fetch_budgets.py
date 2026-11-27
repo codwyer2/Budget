@@ -44,10 +44,14 @@ def download(url: str, dest_dir: Path) -> str:
 def linked_files(page_url: str) -> list[str]:
     r = session.get(page_url, timeout=60)
     r.raise_for_status()
+    title = re.search(r"<title>(.*?)</title>", r.text, re.S)
+    print(f"page {r.status_code} {len(r.text)}b final={r.url} title={title.group(1).strip()[:80] if title else None} "
+          f"binaries={r.text.count('/binaries/')}", flush=True)
     links = set()
     for href in re.findall(r'href=["\']([^"\']+)["\']', r.text):
-        full = urljoin(r.url, href.split("#")[0])
-        if urlparse(full).path.lower().endswith(EXT):
+        full = urljoin(r.url, href.split("#")[0].replace("&amp;", "&"))
+        path = unquote(urlparse(full).path).lower()
+        if path.endswith(EXT) or "/binaries/" in path:
             links.add(full)
     return sorted(links)
 
