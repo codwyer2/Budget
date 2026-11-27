@@ -34,16 +34,66 @@ def download(url: str, dest_dir: Path) -> str:
     if dest.exists() and dest.stat().st_size > 0:
         return f"exists:{dest.relative_to(ROOT)}"
     r = session.get(url, timeout=120)
-    r.raise_for_status()
+    if r.status_code == 202 or not r.content:
+        resp = browser_ctx().request.get(url, timeout=120000)
+        if not resp.ok or not resp.body():
+            raise RuntimeError(f"browser fetch failed {resp.status}")
+        content = resp.body()
+    else:
+        r.raise_for_status()
+        content = r.content
+    if content[:15].lower().startswith((b"<!doctype", b"<html")):
+        raise RuntimeError("got HTML, not a document")
     if not dest.suffix:
         dest = dest.with_suffix(".pdf")
-    dest.write_bytes(r.content)
+    dest.write_bytes(content)
     return f"saved:{dest.relative_to(ROOT)}"
 
 
-def linked_files(page_url: str) -> list[str]:
-    r = session.get(page_url, timeout=60)
+_browser = None
+
+
+def browser_ctx():
+    """Headless Chromium context, used when gov.scot answers requests with a bot challenge."""
+    global _browser
+    if _browser is None:
+        from playwright.sync_api import sync_playwright
+        pw = sync_playwright().start()
+        b = pw.chromium.launch()
+        _browser = b.new_context(user_agent=(
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+            "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"), accept_downloads=True)
+    return _browser
+
+
+def browser_get(url: str) -> tuple[str, str]:
+    page = browser_ctx().new_page()
+    page.goto(url, wait_until="networkidle", timeout=90000)
+    for _ in range(10):
+        if "<a" in page.content():
+            break
+        page.wait_for_timeout(1500)
+    html, final = page.content(), page.url
+    page.close()
+    return html, final
+
+
+class _Resp:
+    def __init__(self, text, url, status=200):
+        self.text, self.url, self.status_code = text, url, status
+
+
+def get_page(url: str):
+    r = session.get(url, timeout=60)
+    if r.status_code == 202 or not r.text.strip():
+        html, final = browser_get(url)
+        return _Resp(html, final)
     r.raise_for_status()
+    return r
+
+
+def linked_files(page_url: str) -> list[str]:
+    r = get_page(page_url)
     title = re.search(r"<title>(.*?)</title>", r.text, re.S)
     print(f"page {r.status_code} {len(r.text)}b final={r.url} title={title.group(1).strip()[:80] if title else None} "
           f"binaries={r.text.count('/binaries/')}", flush=True)
