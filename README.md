@@ -43,10 +43,8 @@ Budget documents for the Scottish Parliament since devolution: every Budget (Sco
 | 2018-19 | Draft Budget | [Scottish Budget: Draft Budget 2018-19](https://www.gov.scot/publications/scottish-budget-draft-budget-2018-19/documents/) |
 | 2019-20 | Budget (Scotland) Act | [Budget (Scotland) Act 2019 (2019 asp 3)](https://www.legislation.gov.uk/asp/2019/3/pdfs/asp_20190003_en.pdf) |
 | 2019-20 | Scottish Budget | [Scottish Budget 2019-20](https://dera.ioe.ac.uk/id/eprint/32654/1/govscot_document%204.pdf) |
-| 2019-20 | Scottish Budget | [Scottish Budget 2019-20: supporting files](https://www.gov.scot/publications/scottish-budget-2019-20/documents/) |
 | 2020-21 | Budget (Scotland) Act | [Budget (Scotland) Act 2020 (2020 asp 5)](https://www.legislation.gov.uk/asp/2020/5/pdfs/asp_20200005_en.pdf) |
 | 2020-21 | Scottish Budget | [Scottish Budget 2020-21](https://dera.ioe.ac.uk/id/eprint/35246/1/scottish-budget-2020-21.pdf) |
-| 2020-21 | Scottish Budget | [Scottish Budget 2020-21: supporting files](https://www.gov.scot/publications/scottish-budget-2020-21/documents/) |
 | 2021-22 | Budget (Scotland) Act | [Budget (Scotland) Act 2021 (2021 asp 8)](https://www.legislation.gov.uk/asp/2021/8/pdfs/asp_20210008_en.pdf) |
 | 2021-22 | Scottish Budget | [Scottish Budget 2021-22](https://www.gov.scot/publications/scottish-budget-2021-22/documents/) |
 | 2022-23 | Budget (Scotland) Act | [Budget (Scotland) Act 2022 (2022 asp 3)](https://www.legislation.gov.uk/asp/2022/3/pdfs/asp_20220003_en.pdf) |
@@ -66,6 +64,7 @@ Budget documents for the Scottish Parliament since devolution: every Budget (Sco
 - Executive draft budgets 2000-01 to 2007-08 (except Building a Better Scotland 2003-06), and Draft Budgets 2008-09, 2009-10, 2013-14 and 2014-15: the original gov.scot pages are archived or return 404. The Acts for those years are included. Archived copies are likely in the NRS web archive (webarchive.nrscotland.gov.uk).
 - gov.scot serves cloud runners a bot challenge, so `kind=page` entries are fetched with headless Chromium (Playwright). Pages moved to webarchive.nrscotland.gov.uk sit behind a Cloudflare Turnstile check and cannot be fetched automatically.
 - Scottish Budget 2027-28 not yet published (as at 27 November 2026). Add a row to `manifest.csv` when it is.
+- 2019-20 and 2020-21 supporting spreadsheets: gov.scot now redirects these to the UK Web Archive, which refuses automated access. The main budget PDFs for both years are included.
 - Autumn/Spring Budget Revisions are included only for 2025-26.
 
 Sources: legislation.gov.uk (Acts), gov.scot, DERA (UCL Institute of Education), IRISS Learning Exchange, transform.scot archive. Crown copyright, Open Government Licence v3.0.
