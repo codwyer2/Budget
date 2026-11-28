@@ -10,6 +10,11 @@ All documents are stored as files in [`documents/`](documents/), one folder per 
 - `manifest.csv` — source list (financial year, type, title, URL, kind).
 - `scripts/fetch_budgets.py` — downloads each entry into `documents/<financial_year>/`. For `kind=page` entries it downloads every PDF/spreadsheet linked from the page.
 - `.github/workflows/fetch-budgets.yml` — runs the script on GitHub and commits the results. Trigger manually from Actions → *Fetch Scottish budget documents* → Run workflow; it also runs when the manifest changes.
+- [`AUDIT.md`](AUDIT.md): comparability audit of the Level 4 data, 2022-23 to 2026-27, and rules for comparisons.
+- [`BUDGET_DAY_PLAN.md`](BUDGET_DAY_PLAN.md): run-up and budget-day plan for 2027-28, with a watch-list.
+- `scripts/audit_level4.py`, `scripts/build_crosswalk.py`: reproducible audit and crosswalk. Outputs go to `audit/`.
+- `audit/crosswalk_2026-27_level4_to_new_portfolios.csv`: every 2026-27 Level 4 line mapped to the post-May 2026 portfolios.
+- `audit/ssr_2026_level2_plans.csv`: Scottish Spending Review 2026 Level 2 plans to 2028-29, mapped to the new portfolios.
 - `documents/download_log.csv` — per-URL outcome of the last run.
 
 ## Coverage
@@ -61,6 +66,9 @@ All documents are stored as files in [`documents/`](documents/), one folder per 
 | 2025-26 | Spring Budget Revision: Spring Budget Revision 2025-26: supporting document | [spring-budget-revision-2025-26-supporting-document.pdf](documents/2025-26/spring-budget-revision-2025-26-supporting-document.pdf) | [source](https://www.gov.scot/publications/spring-budget-revision-2025-26-supporting-document/documents/) |
 | 2026-27 | Budget (Scotland) Act: Budget (Scotland) Act 2026 (2026 asp 8) | [asp_20260008_en.pdf](documents/2026-27/asp_20260008_en.pdf) | [source](https://www.legislation.gov.uk/asp/2026/8/pdfs/asp_20260008_en.pdf) |
 | 2026-27 | Scottish Budget: Scottish Budget 2026-27 | [additional-budget-disclosure-prior-year-comparative-information.xlsx](documents/2026-27/additional-budget-disclosure-prior-year-comparative-information.xlsx)<br>[analysis-classification-functions-government-cofog.xlsx](documents/2026-27/analysis-classification-functions-government-cofog.xlsx)<br>[budget-split-hmt-aggregate.xlsx](documents/2026-27/budget-split-hmt-aggregate.xlsx)<br>[level-4-workbooks-2026-27-amended-stage-2.xlsx](documents/2026-27/level-4-workbooks-2026-27-amended-stage-2.xlsx)<br>[outturn-comparison-2017-18-2024-25.xlsx](documents/2026-27/outturn-comparison-2017-18-2024-25.xlsx)<br>[portfolio-chapters-annex-tables-amended-stage-2.xlsx](documents/2026-27/portfolio-chapters-annex-tables-amended-stage-2.xlsx)<br>[pre-budget-scrutiny-parliamentary-committees.pdf](documents/2026-27/pre-budget-scrutiny-parliamentary-committees.pdf)<br>[scottish-budget-2026-2027.pdf](documents/2026-27/scottish-budget-2026-2027.pdf)<br>[table-4-17-estimated-local-government-funding-outwith-core-settlement.xlsx](documents/2026-27/table-4-17-estimated-local-government-funding-outwith-core-settlement.xlsx) | [source](https://www.gov.scot/publications/scottish-budget-2026-2027/documents/) |
+| 2026-27 | Autumn Budget Revision: Autumn Budget Revision 2026-27: supporting document (new portfolio structure) | [scotlands-budget-documents-2026-27-autumn-budget-revision-budget-scotland-act-year-ending-31-march-2027.pdf](documents/2026-27/scotlands-budget-documents-2026-27-autumn-budget-revision-budget-scotland-act-year-ending-31-march-2027.pdf) | [source](https://www.gov.scot/publications/2026-27-autumn-budget-revision-supporting-document/documents/) |
+| 2026-27 | Spending Review: Scottish Spending Review 2026 (indicative plans to 2028-29) | [scottish-spending-review-2026.pdf](documents/2026-27/scottish-spending-review-2026.pdf) | [source](https://www.gov.scot/publications/scottish-spending-review-2026/documents/) |
+| reference | Deflators: HM Treasury GDP deflators at market prices, October 2026 Budget | [GDP_Deflators_Budget_October_2026_update.xlsx](documents/reference/GDP_Deflators_Budget_October_2026_update.xlsx) | [source](https://assets.publishing.service.gov.uk/media/6ae32ab0a5c2f99e3a7b82e3/GDP_Deflators_Budget_October_2026_update.xlsx) |
 
 ## Known gaps
 

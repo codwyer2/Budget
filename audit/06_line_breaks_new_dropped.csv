@@ -1,0 +1,874 @@
+from_year,to_year,status,level4,sheet,value
+2022-23,2023-24,dropped,agency administration costs | road safety,"NZ, E & T",20.765
+2022-23,2023-24,dropped,agricultural transformation | development support,RA & I,10.0
+2022-23,2023-24,dropped,agricultural transformation | national test programme,RA & I,10.0
+2022-23,2023-24,dropped,alcohol and drugs policy | reducing drug deaths,H & SC,61.0
+2022-23,2023-24,dropped,connected communities | connected communities,"SJ, H & LG",5.181
+2022-23,2023-24,dropped,curriculum and qualifications | general curriculum,E & S,31.442
+2022-23,2023-24,dropped,curriculum and qualifications | learning and support -advice and policy,E & S,0.493
+2022-23,2023-24,dropped,"curriculum and qualifications | qualifications, assessment & skills",E & S,0.013
+2022-23,2023-24,dropped,curriculum and qualifications | scottish qualifications authority,E & S,25.631
+2022-23,2023-24,dropped,curriculum and qualifications | scottish qualifications authority - capital,E & S,2.5
+2022-23,2023-24,dropped,curriculum and qualifications | sqa development /accommodation costs,E & S,3.425
+2022-23,2023-24,dropped,early years | welfare foods,H & SC,0.0
+2022-23,2023-24,dropped,"energy | energy consents, strategy and operations","NZ, E & T",3.664
+2022-23,2023-24,dropped,energy | energy efficiency and industries,"NZ, E & T",119.586
+2022-23,2023-24,dropped,energy | financial transactions (expenditure),"NZ, E & T",6.0
+2022-23,2023-24,dropped,energy | financial transactions (income),"NZ, E & T",-3.7
+2022-23,2023-24,dropped,energy | low carbon economy,"NZ, E & T",50.879
+2022-23,2023-24,dropped,energy | renewable and community energy,"NZ, E & T",43.213
+2022-23,2023-24,dropped,environmental quality | air quality capital grant,"NZ, E & T",1.0
+2022-23,2023-24,dropped,environmental quality | river basin management plans,"NZ, E & T",5.543
+2022-23,2023-24,dropped,equalities | promoting equality and human rights,"SJ, H & LG",44.977
+2022-23,2023-24,dropped,finance | resource costs of borrowing,F & E,167.8
+2022-23,2023-24,dropped,forth and tay road bridge authorities | forth bridges operating company resource grant,"NZ, E & T",0.0
+2022-23,2023-24,dropped,forth and tay road bridge authorities | forth road bridge capital maintenance,"NZ, E & T",0.0
+2022-23,2023-24,dropped,forth and tay road bridge authorities | queensferry crossing,"NZ, E & T",1.8
+2022-23,2023-24,dropped,forth and tay road bridge authorities | tay road bridge capital grant,"NZ, E & T",0.8
+2022-23,2023-24,dropped,forth and tay road bridge authorities | tay road bridge resource grant,"NZ, E & T",1.759
+2022-23,2023-24,dropped,fuel poverty/energy efficiency | fuel poverty/energy efficiency financial transactions (expenditure),"NZ, E & T",41.5
+2022-23,2023-24,dropped,gaelic | gaelic schools (crtfr),E & S,1.0
+2022-23,2023-24,dropped,gaelic | smo/ storlann,E & S,2.15
+2022-23,2023-24,dropped,general dental services | adult survivors fund (survivor support policy),H & SC,2.854
+2022-23,2023-24,dropped,general dental services | child abuse inquiry - survivor support fund (future pathways),H & SC,5.0
+2022-23,2023-24,dropped,general dental services | community eyecare - general ophthalmic services,H & SC,118.0
+2022-23,2023-24,dropped,general dental services | community eyecare - reform and delivery,H & SC,7.485
+2022-23,2023-24,dropped,general dental services | general ophthalmic services,H & SC,0.0
+2022-23,2023-24,dropped,general dental services | keys to life (learning disability),H & SC,3.311
+2022-23,2023-24,dropped,general dental services | mental health renewal and recovery plan,H & SC,120.0
+2022-23,2023-24,dropped,general dental services | mental health service improvement,H & SC,142.723
+2022-23,2023-24,dropped,general dental services | mental health services,H & SC,0.0
+2022-23,2023-24,dropped,general dental services | oral health measures,H & SC,4.859
+2022-23,2023-24,dropped,general dental services | other below £2m,H & SC,13.26
+2022-23,2023-24,dropped,general dental services | scottish autism strategy,H & SC,3.097
+2022-23,2023-24,dropped,general medical services | audiology service,H & SC,2.0
+2022-23,2023-24,dropped,miscellaneous other services and resource income (restated) | board resilience,H & SC,14.865
+2022-23,2023-24,dropped,miscellaneous other services and resource income (restated) | corporate support,H & SC,31.224
+2022-23,2023-24,dropped,miscellaneous other services and resource income (restated) | efficiency savings,H & SC,-49.706
+2022-23,2023-24,dropped,miscellaneous other services and resource income (restated) | empowering communities,H & SC,4.0
+2022-23,2023-24,dropped,miscellaneous other services and resource income (restated) | forensic medical services (fms) act implementation,H & SC,3.35
+2022-23,2023-24,dropped,miscellaneous other services and resource income (restated) | health innovation,H & SC,4.56
+2022-23,2023-24,dropped,miscellaneous other services and resource income (restated) | health research,H & SC,47.342
+2022-23,2023-24,dropped,miscellaneous other services and resource income (restated) | medical devices - udi and scanning,H & SC,2.3
+2022-23,2023-24,dropped,miscellaneous other services and resource income (restated) | mesh injured women's support fund,H & SC,2.5
+2022-23,2023-24,dropped,miscellaneous other services and resource income (restated) | other board services and miscellaneous income,H & SC,-55.704
+2022-23,2023-24,dropped,miscellaneous other services and resource income (restated) | procurement - eps,H & SC,2.5
+2022-23,2023-24,dropped,miscellaneous other services and resource income (restated) | realistic medicine,H & SC,2.29
+2022-23,2023-24,dropped,more homes | income,"SJ, H & LG",-18.4
+2022-23,2023-24,dropped,national parks | cairngorms national park authority capital,"NZ, E & T",0.6
+2022-23,2023-24,dropped,national parks | cairngorms npa resource consumption - other,"NZ, E & T",2.342
+2022-23,2023-24,dropped,national parks | cairngorms npa resource consumption - staff costs,"NZ, E & T",4.125
+2022-23,2023-24,dropped,national parks | cairngorms npa resource consumption -depreciation,"NZ, E & T",0.339
+2022-23,2023-24,dropped,national parks | ll&tt npa resource consumption - depreciation,"NZ, E & T",0.8
+2022-23,2023-24,dropped,national parks | ll&tt npa resource consumption - other,"NZ, E & T",2.519
+2022-23,2023-24,dropped,national parks | ll&tt npa resource consumption - staff costs,"NZ, E & T",6.075
+2022-23,2023-24,dropped,national police funding and reform | police reform and change,J & V,29.993
+2022-23,2023-24,dropped,"natural resources, peatland and flooding | flood risk management","NZ, E & T",2.867
+2022-23,2023-24,dropped,"natural resources, peatland and flooding | natural resources","NZ, E & T",29.789
+2022-23,2023-24,dropped,"natural resources, peatland and flooding | peatlands","NZ, E & T",23.719
+2022-23,2023-24,dropped,organisational readiness | covid recovery,DFM & CR,1.235
+2022-23,2023-24,dropped,other miscellaneous | criminal justice working fund,J & V,0.107
+2022-23,2023-24,dropped,pharmaceutical services contractors' remuneration | minor ailment service,H & SC,10.0
+2022-23,2023-24,dropped,quality and improvement | palliative care,H & SC,2.6
+2022-23,2023-24,dropped,quality and improvement | transformational change fund,H & SC,3.0
+2022-23,2023-24,dropped,royal botanic garden edinburgh (rbge) | rbge resource,"NZ, E & T",10.87
+2022-23,2023-24,dropped,scottish environment protection agency | sepa capital expenditure,"NZ, E & T",4.1
+2022-23,2023-24,dropped,scottish environment protection agency | sepa resource consumption - depreciation,"NZ, E & T",5.3
+2022-23,2023-24,dropped,scottish environment protection agency | sepa resource consumption - other,"NZ, E & T",3.986
+2022-23,2023-24,dropped,scottish environment protection agency | sepa resource consumption - staff costs,"NZ, E & T",28.02
+2022-23,2023-24,dropped,social care investment | additional support for social care,H & SC,830.6
+2022-23,2023-24,dropped,social care investment | additional support for social care - mental health counsellors,H & SC,16.0
+2022-23,2023-24,dropped,social care investment | care inspectorate,H & SC,25.489
+2022-23,2023-24,dropped,social care investment | carer's act capacity building,H & SC,0.8
+2022-23,2023-24,dropped,social care investment | health and social care integration,H & SC,2.312
+2022-23,2023-24,dropped,social care investment | hospital at home,H & SC,3.6
+2022-23,2023-24,dropped,social care investment | independent living fund,H & SC,53.4
+2022-23,2023-24,dropped,social care investment | nurse-led ipc,H & SC,14.0
+2022-23,2023-24,dropped,social care investment | other below £2m,H & SC,12.622
+2022-23,2023-24,dropped,social care investment | self directed support programme,H & SC,10.23
+2022-23,2023-24,dropped,social care investment | short breaks fund,H & SC,3.0
+2022-23,2023-24,dropped,social care investment | towards the national care service,H & SC,165.0
+2022-23,2023-24,dropped,social security assistance | low income winter heating assistance,"SJ, H & LG",21.1
+2022-23,2023-24,dropped,support for sustainable travel | transport information,"NZ, E & T",0.6
+2022-23,2023-24,dropped,victim/witness support | support organisations,J & V,5.668
+2022-23,2023-24,dropped,workforce and infrastructure | npd unitary charges,E & S,58.58
+2022-23,2023-24,dropped,workforce and infrastructure | technologies for learning indirect capital,E & S,10.0
+2022-23,2023-24,dropped,workforce and nursing | ahp & hcs training & development,H & SC,9.465
+2022-23,2023-24,dropped,workforce and nursing | bursary (nursing & midwifery),H & SC,128.721
+2022-23,2023-24,dropped,workforce and nursing | capacity & recruitment strategy,H & SC,10.6
+2022-23,2023-24,dropped,workforce and nursing | clinical academics and sagps,H & SC,7.462
+2022-23,2023-24,dropped,"workforce and nursing | developing career pathways for nurses, midwives and health care support workers",H & SC,2.964
+2022-23,2023-24,dropped,workforce and nursing | distinction awards,H & SC,6.5
+2022-23,2023-24,dropped,workforce and nursing | district nurses,H & SC,9.5
+2022-23,2023-24,dropped,workforce and nursing | expansion posts,H & SC,17.814
+2022-23,2023-24,dropped,workforce and nursing | gp training places,H & SC,6.275
+2022-23,2023-24,dropped,workforce and nursing | iwp additional foundation posts,H & SC,5.251
+2022-23,2023-24,dropped,workforce and nursing | leadership & talent management,H & SC,2.5
+2022-23,2023-24,dropped,workforce and nursing | medical education package,H & SC,10.755
+2022-23,2023-24,dropped,workforce and nursing | medical school places,H & SC,24.654
+2022-23,2023-24,dropped,workforce and nursing | nhs academy,H & SC,2.5
+2022-23,2023-24,dropped,workforce and nursing | ntc education and training,H & SC,3.5
+2022-23,2023-24,dropped,workforce and nursing | nursing and midwifery contribution to the quality strategy,H & SC,2.261
+2022-23,2023-24,dropped,workforce and nursing | nursing workload & workforce capacity building,H & SC,5.131
+2022-23,2023-24,dropped,workforce and nursing | other below £2m,H & SC,28.538
+2022-23,2023-24,dropped,workforce and nursing | paramedics bursaries,H & SC,8.6
+2022-23,2023-24,dropped,workforce and nursing | pre-reg. nursing & midwifery training,H & SC,100.598
+2022-23,2023-24,dropped,workforce and nursing | staff wellbeing,H & SC,9.15
+2022-23,2023-24,new,agricultural reform programme | delivery costs - resource,RAI,8.2
+2022-23,2023-24,new,agricultural reform programme | development support,RAI,10.8
+2022-23,2023-24,new,agricultural reform programme | national test programme,RAI,20.0
+2022-23,2023-24,new,alcohol and drugs policy | national mission on drugs,H&SC,62.0
+2022-23,2023-24,new,community eyecare | community eyecare,H&SC,121.612
+2022-23,2023-24,new,consumer scotland | consumer scotland,F&E,2.4
+2022-23,2023-24,new,covid-19 funding and other services (restated) | board resilience,H&SC,12.177
+2022-23,2023-24,new,covid-19 funding and other services (restated) | corporate support,H&SC,30.174
+2022-23,2023-24,new,covid-19 funding and other services (restated) | empowering communities,H&SC,3.492
+2022-23,2023-24,new,covid-19 funding and other services (restated) | forensic medical services (fms) act implementation,H&SC,3.35
+2022-23,2023-24,new,covid-19 funding and other services (restated) | health innovation,H&SC,4.06
+2022-23,2023-24,new,covid-19 funding and other services (restated) | health research,H&SC,42.529
+2022-23,2023-24,new,covid-19 funding and other services (restated) | medical devices - udi and scanning,H&SC,1.8
+2022-23,2023-24,new,covid-19 funding and other services (restated) | mesh injured women's support fund,H&SC,2.5
+2022-23,2023-24,new,covid-19 funding and other services (restated) | other board services and miscellaneous income,H&SC,147.471
+2022-23,2023-24,new,covid-19 funding and other services (restated) | procurement - eps,H&SC,2.5
+2022-23,2023-24,new,covid-19 funding and other services (restated) | realistic medicine,H&SC,2.02
+2022-23,2023-24,new,curriculum | general curriculum,E&S,31.505
+2022-23,2023-24,new,education and training | ahp & hcs training & development,H&SC,9.465
+2022-23,2023-24,new,education and training | bursary (nursing & midwifery),H&SC,132.836
+2022-23,2023-24,new,education and training | clinical academics and sagps,H&SC,7.645
+2022-23,2023-24,new,education and training | distinction awards,H&SC,5.6
+2022-23,2023-24,new,education and training | district nurses,H&SC,11.0
+2022-23,2023-24,new,education and training | gp training places,H&SC,4.141
+2022-23,2023-24,new,education and training | iwp additional foundation posts,H&SC,8.917
+2022-23,2023-24,new,education and training | medical education package,H&SC,11.4
+2022-23,2023-24,new,education and training | medical school places,H&SC,27.254
+2022-23,2023-24,new,education and training | nhs academy,H&SC,2.5
+2022-23,2023-24,new,education and training | nursing and midwifery contribution to the quality strategy,H&SC,2.236
+2022-23,2023-24,new,education and training | nursing workload & workforce capacity building,H&SC,4.874
+2022-23,2023-24,new,education and training | other below £2m,H&SC,27.93
+2022-23,2023-24,new,education and training | paramedics bursaries,H&SC,10.0
+2022-23,2023-24,new,education and training | pre-reg. nursing & midwifery training,H&SC,103.448
+2022-23,2023-24,new,education and training | workforce projections,H&SC,37.816
+2022-23,2023-24,new,"education reform | qualifications, assessment & skills",E&S,0.013
+2022-23,2023-24,new,education reform | scottish qualifications authority,E&S,23.631
+2022-23,2023-24,new,education reform | scottish qualifications authority - capital,E&S,2.5
+2022-23,2023-24,new,education reform | sqa development /accommodation costs,E&S,3.425
+2022-23,2023-24,new,employment and training interventions | rounding adjustments,E&S,0.0
+2022-23,2023-24,new,energy | energy - energy industries,NZET,76.886
+2022-23,2023-24,new,energy | energy heat in buildings and low carbon,NZET,154.458
+2022-23,2023-24,new,energy | energy heat in buildings and low carbon financial transactions,NZET,0.0
+2022-23,2023-24,new,energy | energy heat in buildings and low carbon financial transactions (income),NZET,0.0
+2022-23,2023-24,new,energy | energy operating costs,NZET,18.075
+2022-23,2023-24,new,"energy | onshore electricity, strategy and consents",NZET,-0.95
+2022-23,2023-24,new,environmental quality | flood risk management,NZET,1.472
+2022-23,2023-24,new,environmental quality | water environment,NZET,2.815
+2022-23,2023-24,new,"equality, inclusion and human rights | connected communities",SJHLG,5.294
+2022-23,2023-24,new,"equality, inclusion and human rights | delivery & mainstreaming",SJHLG,2.97
+2022-23,2023-24,new,"equality, inclusion and human rights | equality & inclusion",SJHLG,39.055
+2022-23,2023-24,new,"equality, inclusion and human rights | human rights policy",SJHLG,1.605
+2022-23,2023-24,new,"equality, inclusion and human rights | promoting equality and human rights",SJHLG,0.0
+2022-23,2023-24,new,fuel poverty/energy efficiency | fuel poverty/energy efficiency financial transactions,NZET,44.2
+2022-23,2023-24,new,"gaelic | gaelic education, culture and arts",E&S,2.15
+2022-23,2023-24,new,gaelic | gaelic schools,E&S,1.0
+2022-23,2023-24,new,governance and reform | covid recovery,DFMCR,1.458
+2022-23,2023-24,new,health improvement and protection | research data scotland (rds),H&SC,3.3
+2022-23,2023-24,new,health improvement and protection | tobacco control (smoking),H&SC,2.934
+2022-23,2023-24,new,highlands and islands enterprise | highlands and islands enterprise ft's (income),F&E,-0.1
+2022-23,2023-24,new,mental health services | adult survivors fund (survivor support policy),H&SC,2.854
+2022-23,2023-24,new,mental health services | child abuse inquiry - survivor support fund (future pathways),H&SC,5.0
+2022-23,2023-24,new,mental health services | keys to life (learning disability),H&SC,3.311
+2022-23,2023-24,new,mental health services | mental health renewal and recovery plan,H&SC,120.0
+2022-23,2023-24,new,mental health services | mental health service improvement,H&SC,142.723
+2022-23,2023-24,new,mental health services | other below £2m,H&SC,13.26
+2022-23,2023-24,new,mental health services | scottish autism strategy,H&SC,3.097
+2022-23,2023-24,new,more homes | housing receipts,SJHLG,-16.3
+2022-23,2023-24,new,national care service / adult social care | care inspectorate,H&SC,27.489
+2022-23,2023-24,new,national care service / adult social care | health and social care integration,H&SC,2.312
+2022-23,2023-24,new,national care service / adult social care | hospital at home,H&SC,3.6
+2022-23,2023-24,new,national care service / adult social care | independent living fund,H&SC,53.4
+2022-23,2023-24,new,national care service / adult social care | other below £2m,H&SC,12.622
+2022-23,2023-24,new,national care service / adult social care | self directed support programme,H&SC,10.23
+2022-23,2023-24,new,national care service / adult social care | short breaks fund,H&SC,8.0
+2022-23,2023-24,new,national care service / adult social care | social care nurse-led directors,H&SC,14.0
+2022-23,2023-24,new,national care service / adult social care | social care support and ncs delivery,H&SC,1067.3
+2022-23,2023-24,new,national parks | cairngorms npa capital,NZET,1.1
+2022-23,2023-24,new,national parks | cairngorms npa resource - other,NZET,2.283
+2022-23,2023-24,new,national parks | cairngorms npa resource - staff costs,NZET,4.761
+2022-23,2023-24,new,national parks | cairngorms npa resource -depreciation,NZET,0.339
+2022-23,2023-24,new,national parks | ll&tt npa resource - depreciation,NZET,0.8
+2022-23,2023-24,new,national parks | ll&tt npa resource - other,NZET,2.734
+2022-23,2023-24,new,national parks | ll&tt npa resource - staff costs,NZET,6.69
+2022-23,2023-24,new,natural resources and peatland | natural resources,NZET,34.104
+2022-23,2023-24,new,natural resources and peatland | peatlands,NZET,26.55
+2022-23,2023-24,new,offshore wind | offshore wind,NZET,6.201
+2022-23,2023-24,new,other expenditure | road safety,NZET,24.983
+2022-23,2023-24,new,other expenditure | transport information,NZET,0.582
+2022-23,2023-24,new,regeneration | regeneration programmes - ft income,F&E,-4.0
+2022-23,2023-24,new,regeneration | spruce income,F&E,-13.0
+2022-23,2023-24,new,royal botanic garden edinburgh (rbge) | rbge resource - income,NZET,-4.208
+2022-23,2023-24,new,royal botanic garden edinburgh (rbge) | rbge resource - other,NZET,4.784
+2022-23,2023-24,new,royal botanic garden edinburgh (rbge) | rbge resource - staff costs,NZET,10.511
+2022-23,2023-24,new,science and advice for scottish agriculture | potato cyst nematode (pcn) improvement strategy,RAI,0.7
+2022-23,2023-24,new,scottish environment protection agency | sepa capital,NZET,6.2
+2022-23,2023-24,new,scottish environment protection agency | sepa income,NZET,-46.996
+2022-23,2023-24,new,scottish environment protection agency | sepa resource - depreciation,NZET,3.713
+2022-23,2023-24,new,scottish environment protection agency | sepa resource - other,NZET,24.037
+2022-23,2023-24,new,scottish environment protection agency | sepa resource - staff costs,NZET,62.007
+2022-23,2023-24,new,social security assistance | winter heating payment,SJHLG,23.6
+2022-23,2023-24,new,south of scotland enterprise | south of scotland enterprise ft income,F&E,-0.35
+2022-23,2023-24,new,strategy girfec and the promise | whole family wellbeing funding,E&S,50.0
+2022-23,2023-24,new,tay road bridge authorities | queensferry crossing,NZET,0.0
+2022-23,2023-24,new,tay road bridge authorities | tay road bridge capital grant,NZET,6.53
+2022-23,2023-24,new,tay road bridge authorities | tay road bridge resource grant,NZET,1.612
+2022-23,2023-24,new,ukrainian resettlement | rounding adjustments,SJHLG,0.0
+2022-23,2023-24,new,ukrainian resettlement | ukrainian resettlement,SJHLG,72.292
+2022-23,2023-24,new,workforce and infrastructure | learning and support -advice and policy,E&S,0.481
+2022-23,2023-24,new,workforce and infrastructure | schools for the future unitary charges,E&S,70.98
+2023-24,2024-25,dropped,climate change | climate action and just transition fund,NZET,79.463
+2023-24,2024-25,dropped,climate change | climate change policy,NZET,1.698
+2023-24,2024-25,dropped,covid-19 funding and other services (restated) | procurement - eps,H&SC,2.5
+2023-24,2024-25,dropped,covid-19 funding and other services (restated) | realistic medicine,H&SC,2.02
+2023-24,2024-25,dropped,creating positive futures | children young people and families early intervention fund (cypfeif),E&S,16.0
+2023-24,2024-25,dropped,curriculum | general curriculum,E&S,31.505
+2023-24,2024-25,dropped,early years | baby box,H&SC,9.04
+2023-24,2024-25,dropped,economic advice | consumer policy and advice,F&E,2.616
+2023-24,2024-25,dropped,economic advice | council of economic advisers,F&E,0.0
+2023-24,2024-25,dropped,economic advice | office of the chief economic adviser,F&E,8.723
+2023-24,2024-25,dropped,education and training | gp training places,H&SC,4.141
+2023-24,2024-25,dropped,education and training | iwp additional foundation posts,H&SC,8.917
+2023-24,2024-25,dropped,education and training | medical education package,H&SC,11.4
+2023-24,2024-25,dropped,education and training | medical school places,H&SC,27.254
+2023-24,2024-25,dropped,education and training | nhs academy,H&SC,2.5
+2023-24,2024-25,dropped,education and training | workforce projections,H&SC,37.816
+2023-24,2024-25,dropped,education reform | education reform,E&S,12.933
+2023-24,2024-25,dropped,"education reform | qualifications, assessment & skills",E&S,0.013
+2023-24,2024-25,dropped,employability and training | employability and workforce skills,F&E,94.922
+2023-24,2024-25,dropped,employability and training | employability-fair start scotland,F&E,31.997
+2023-24,2024-25,dropped,employability and training | fair work,F&E,8.23
+2023-24,2024-25,dropped,"employability and training | young person's guarantee, employability and skills",F&E,0.0
+2023-24,2024-25,dropped,employment and training interventions | education maintenance allowance,E&S,25.0
+2023-24,2024-25,dropped,employment and training interventions | employability,E&S,6.904
+2023-24,2024-25,dropped,employment and training interventions | rounding adjustments,E&S,0.0
+2023-24,2024-25,dropped,employment and training interventions | skills,E&S,14.427
+2023-24,2024-25,dropped,energy | energy heat in buildings and low carbon,NZET,154.458
+2023-24,2024-25,dropped,energy | energy heat in buildings and low carbon financial transactions,NZET,0.0
+2023-24,2024-25,dropped,energy | energy heat in buildings and low carbon financial transactions (income),NZET,0.0
+2023-24,2024-25,dropped,energy | energy operating costs,NZET,18.075
+2023-24,2024-25,dropped,enterprise | manufacturing opportunities,F&E,1.65
+2023-24,2024-25,dropped,"equality, inclusion and human rights | connected communities",SJHLG,5.294
+2023-24,2024-25,dropped,"equality, inclusion and human rights | delivery & mainstreaming",SJHLG,2.97
+2023-24,2024-25,dropped,"equality, inclusion and human rights | equality & inclusion",SJHLG,39.055
+2023-24,2024-25,dropped,"equality, inclusion and human rights | human rights policy",SJHLG,1.605
+2023-24,2024-25,dropped,"equality, inclusion and human rights | promoting equality and human rights",SJHLG,0.0
+2023-24,2024-25,dropped,finance | exchequer and finance,F&E,12.418
+2023-24,2024-25,dropped,finance | finance - financial transactions (expenditure),F&E,0.0
+2023-24,2024-25,dropped,finance | procurement shared services,F&E,24.532
+2023-24,2024-25,dropped,finance | public information and engagement,F&E,2.261
+2023-24,2024-25,dropped,finance | scotland acts - tax implementation and management,F&E,2.179
+2023-24,2024-25,dropped,finance | scottish futures trust,F&E,3.706
+2023-24,2024-25,dropped,finance | scottish government capital projects,F&E,16.768
+2023-24,2024-25,dropped,food industry support | food industry misc. expenses,RAI,8.4
+2023-24,2024-25,dropped,fuel poverty/energy efficiency | fuel poverty/energy efficiency,NZET,195.103
+2023-24,2024-25,dropped,fuel poverty/energy efficiency | fuel poverty/energy efficiency financial transactions,NZET,44.2
+2023-24,2024-25,dropped,fuel poverty/energy efficiency | fuel poverty/energy efficiency financial transactions (income),NZET,-8.2
+2023-24,2024-25,dropped,growth accelerators | green growth accelerator,F&E,0.0
+2023-24,2024-25,dropped,growth accelerators | growth accelerator,F&E,7.357
+2023-24,2024-25,dropped,growth accelerators | growth accelerators,F&E,7.357
+2023-24,2024-25,dropped,higher education | higher education-advice and policy,E&S,6.494
+2023-24,2024-25,dropped,higher education | student support,E&S,0.46
+2023-24,2024-25,dropped,higher education | university and college international activity,E&S,7.752
+2023-24,2024-25,dropped,international and european relations | migration strategy,CEAC,4.013
+2023-24,2024-25,dropped,judiciary | judicial salaries,JV,36.321
+2023-24,2024-25,dropped,leader | leader,RAI,11.6
+2023-24,2024-25,dropped,local government covid funding | allocation of covid consequentials to local government,SJHLG,0.0
+2023-24,2024-25,dropped,local government elc grant | early learning & childcare expansion (la capital specific grant),E&S,0.0
+2023-24,2024-25,dropped,local government elc grant | early learning & childcare expansion (la resource specific grant),E&S,521.856
+2023-24,2024-25,dropped,local government elc grant | local government elc grant,E&S,521.856
+2023-24,2024-25,dropped,major events | major events,CEAC,24.224
+2023-24,2024-25,dropped,marine | marine scotland,RAI,108.656
+2023-24,2024-25,dropped,mental health services | adult survivors fund (survivor support policy),H&SC,2.854
+2023-24,2024-25,dropped,mental health services | child abuse inquiry - survivor support fund (future pathways),H&SC,5.0
+2023-24,2024-25,dropped,mental health services | keys to life (learning disability),H&SC,3.311
+2023-24,2024-25,dropped,mental health services | mental health renewal and recovery plan,H&SC,120.0
+2023-24,2024-25,dropped,mental health services | mental health service improvement,H&SC,142.723
+2023-24,2024-25,dropped,mental health services | scottish autism strategy,H&SC,3.097
+2023-24,2024-25,dropped,more homes | housing supply - financial transactions (expenditure),SJHLG,170.6
+2023-24,2024-25,dropped,more homes | housing supply - financial transactions (income),SJHLG,-86.0
+2023-24,2024-25,dropped,more homes | housing supply and infrastructure,SJHLG,499.171
+2023-24,2024-25,dropped,motorways and trunk roads | capital land and works,NZET,121.891
+2023-24,2024-25,dropped,national care service / adult social care | self directed support programme,H&SC,10.23
+2023-24,2024-25,dropped,national care service / adult social care | social care nurse-led directors,H&SC,14.0
+2023-24,2024-25,dropped,offshore wind | offshore wind,NZET,6.201
+2023-24,2024-25,dropped,other expenditure | network strengthening,NZET,80.0
+2023-24,2024-25,dropped,other expenditure | other expenditure,NZET,16.833
+2023-24,2024-25,dropped,other expenditure | road safety,NZET,24.983
+2023-24,2024-25,dropped,other expenditure | roads depreciation,NZET,168.6
+2023-24,2024-25,dropped,other expenditure | roads improvements,NZET,29.447
+2023-24,2024-25,dropped,other expenditure | routine and winter maintenance,NZET,114.987
+2023-24,2024-25,dropped,other expenditure | safety cameras,NZET,7.081
+2023-24,2024-25,dropped,other expenditure | structural repairs,NZET,98.65
+2023-24,2024-25,dropped,other expenditure | transport information,NZET,0.582
+2023-24,2024-25,dropped,other miscellaneous | criminal justice reform,JV,5.055
+2023-24,2024-25,dropped,"other miscellaneous | recovery, renewal and transformation fund",JV,42.2
+2023-24,2024-25,dropped,qualifications and accreditation | community learning & development,E&S,3.229
+2023-24,2024-25,dropped,qualifications and accreditation | fae general,E&S,0.099
+2023-24,2024-25,dropped,qualifications and accreditation | scottish credit and qualifications framework,E&S,0.523
+2023-24,2024-25,dropped,qualifications and accreditation | skills for business network,E&S,0.129
+2023-24,2024-25,dropped,"qualifications and accreditation | sqa, vocational qualifications and skills",E&S,1.025
+2023-24,2024-25,dropped,quality and improvement | community care section 10 grants,H&SC,2.787
+2023-24,2024-25,dropped,quality and improvement | person centred health care,H&SC,3.872
+2023-24,2024-25,dropped,quality and improvement | rehabilitation and recovery framework,H&SC,3.0
+2023-24,2024-25,dropped,quality and improvement | thrombectomy,H&SC,12.5
+2023-24,2024-25,dropped,rail services | major public transport projects,NZET,155.815
+2023-24,2024-25,dropped,rail services | rail franchise,NZET,822.947
+2023-24,2024-25,dropped,rail services | rail infrastructure,NZET,442.0
+2023-24,2024-25,dropped,"redress, relations and response | redress advanced payments",E&S,0.0
+2023-24,2024-25,dropped,"safe & secure scotland | defence, security & cyber resilience",JV,7.02
+2023-24,2024-25,dropped,science engagement and advice | science & society,E&S,3.025
+2023-24,2024-25,dropped,scottish funding council | college npd expenditure,E&S,29.3
+2023-24,2024-25,dropped,social justice and housing covid funding | allocation of covid consequentials to social justice and housing,SJHLG,0.0
+2023-24,2024-25,dropped,social security assistance | attendance allowance,SJHLG,614.1
+2023-24,2024-25,dropped,social security assistance | carer's allowance,SJHLG,371.8
+2023-24,2024-25,dropped,social security assistance | child winter heating assistance,SJHLG,4.7
+2023-24,2024-25,dropped,social security assistance | disability living allowance (adult),SJHLG,437.6
+2023-24,2024-25,dropped,strategy girfec and the promise | getting it right for every child,E&S,0.552
+2023-24,2024-25,dropped,strategy girfec and the promise | improving lives for people with care experience,E&S,15.8
+2023-24,2024-25,dropped,strategy girfec and the promise | the promise,E&S,29.55
+2023-24,2024-25,dropped,strategy girfec and the promise | whole family wellbeing funding,E&S,50.0
+2023-24,2024-25,dropped,tay road bridge authorities | queensferry crossing,NZET,0.0
+2023-24,2024-25,dropped,tay road bridge authorities | tay road bridge capital grant,NZET,6.53
+2023-24,2024-25,dropped,tay road bridge authorities | tay road bridge resource grant,NZET,1.612
+2023-24,2024-25,dropped,workforce and infrastructure | jordanhill school,E&S,7.0
+2023-24,2024-25,dropped,workforce and infrastructure | jordanhill school indirect capital,E&S,0.2
+2023-24,2024-25,dropped,workforce and infrastructure | learning and support -advice and policy,E&S,0.481
+2023-24,2024-25,dropped,workforce and infrastructure | school estate,E&S,0.4
+2023-24,2024-25,dropped,workforce and infrastructure | schools for the future unitary charges,E&S,70.98
+2023-24,2024-25,dropped,workforce and infrastructure | st mary's music school grant payments,E&S,1.6
+2023-24,2024-25,dropped,workforce and infrastructure | teacher training,E&S,178.723
+2023-24,2024-25,dropped,workforce and infrastructure | technologies for learning,E&S,20.31
+2023-24,2024-25,new,care experience - whole family wellbeing | getting it right for every child,E & S,0.552
+2023-24,2024-25,new,care experience - whole family wellbeing | improving lives for people with care experience,E & S,0.0
+2023-24,2024-25,new,care experience - whole family wellbeing | the promise,E & S,33.625
+2023-24,2024-25,new,care experience - whole family wellbeing | whole family wellbeing funding,E & S,50.0
+2023-24,2024-25,new,cares recovery | cares recovery - capital,WENZE,5.0
+2023-24,2024-25,new,cares recovery | cares recovery - resource,WENZE,2.3
+2023-24,2024-25,new,cladding remediation | cladding remediation,SJ,41.309
+2023-24,2024-25,new,climate change | climate action and policy,WENZE,29.0
+2023-24,2024-25,new,climate change | just transition fund,WENZE,12.172
+2023-24,2024-25,new,community led local delivery | community led local delivery,"RA, LR  & I",12.2
+2023-24,2024-25,new,consumer policy and advice | consumer policy and advice,DFM & F,2.504
+2023-24,2024-25,new,corporate running costs | corporate running costs,DFM & F,200.818
+2023-24,2024-25,new,creating positive futures | children young people families early intervention fund (cypfeif) and (cypfal) fund,E & S,16.9
+2023-24,2024-25,new,"critical safety, maintenance and infrastructure | critical safety, maintenance and infrastructure",TRANSPORT,456.166
+2023-24,2024-25,new,"critical safety, maintenance and infrastructure | other expenditure",TRANSPORT,14.002
+2023-24,2024-25,new,"critical safety, maintenance and infrastructure | roads depreciation",TRANSPORT,209.5
+2023-24,2024-25,new,"critical safety, maintenance and infrastructure | safety cameras",TRANSPORT,7.53
+2023-24,2024-25,new,"critical safety, maintenance and infrastructure | woodside viaduct",TRANSPORT,46.969
+2023-24,2024-25,new,curriculum | curriculum,E & S,30.029
+2023-24,2024-25,new,early learning and childcare | holiday meal alternative,E & S,21.75
+2023-24,2024-25,new,economic strategy | 1. national strategy for economic transformation and business and better regulation,WENZE,3.707
+2023-24,2024-25,new,"education and training | leadership, training and capacity","NHSR, H & SC",15.392
+2023-24,2024-25,new,education and training | medical postgraduates,"NHSR, H & SC",40.29
+2023-24,2024-25,new,education and training | medical undergraduates,"NHSR, H & SC",60.654
+2023-24,2024-25,new,education reform | schools reform,E & S,12.206
+2023-24,2024-25,new,employability | employability and workforce skills,WENZE,86.343
+2023-24,2024-25,new,employability | employability-fair start scotland,WENZE,13.036
+2023-24,2024-25,new,employability | fair work and labour strategy,WENZE,3.5
+2023-24,2024-25,new,"employability | young person's guarantee, employability and skills",WENZE,0.0
+2023-24,2024-25,new,energy efficiency and decarbonisation | energy efficiency and decarbonisation,WENZE,344.514
+2023-24,2024-25,new,energy efficiency and decarbonisation | energy efficiency and decarbonisation financial transactions,WENZE,14.1
+2023-24,2024-25,new,energy efficiency and decarbonisation | energy efficiency and decarbonisation financial transactions (income),WENZE,-16.3
+2023-24,2024-25,new,energy efficiency and decarbonisation | operating costs,WENZE,15.912
+2023-24,2024-25,new,enterprise | industrial transformation,WENZE,2.56
+2023-24,2024-25,new,"equality, inclusion and human rights | equalities",SJ,37.498
+2023-24,2024-25,new,"equality, inclusion and human rights | human rights",SJ,2.039
+2023-24,2024-25,new,"equality, inclusion and human rights | mainstreaming and inclusion",SJ,9.274
+2023-24,2024-25,new,"equality, inclusion and human rights | migration strategy",SJ,3.045
+2023-24,2024-25,new,financial transactions repayments | financial transactions repayments,DFM & F,25.0
+2023-24,2024-25,new,food industry support | food and drink,"RA, LR  & I",9.6
+2023-24,2024-25,new,green economy | green economy,WENZE,0.0
+2023-24,2024-25,new,green economy | green growth accelerator,WENZE,0.0
+2023-24,2024-25,new,green economy | green jobs fund,WENZE,0.0
+2023-24,2024-25,new,growth accelerator | growth accelerator,WENZE,8.515
+2023-24,2024-25,new,judicial salaries | judicial salaries,JUSTICE,36.321
+2023-24,2024-25,new,lifelong learning | community learning & development,E & S,2.229
+2023-24,2024-25,new,lifelong learning | international activity,E & S,1.089
+2023-24,2024-25,new,lifelong learning | qualifications and accreditation,E & S,1.548
+2023-24,2024-25,new,lifelong learning | reform programme,E & S,0.099
+2023-24,2024-25,new,lifelong learning | student support & wellbeing,E & S,0.76
+2023-24,2024-25,new,local government | funding held for agreement of council tax freeze,DFM & F,144.0
+2023-24,2024-25,new,marine directorate | marine directorate,"RA, LR  & I",77.999
+2023-24,2024-25,new,mental health services | complex care,"NHSR, H & SC",39.4
+2023-24,2024-25,new,mental health services | mental health & wellbeing,"NHSR, H & SC",76.92
+2023-24,2024-25,new,mental health services | mental health services,"NHSR, H & SC",163.83
+2023-24,2024-25,new,more homes | affordable housing supply programme,SJ,463.617
+2023-24,2024-25,new,more homes | more homes,SJ,6.483
+2023-24,2024-25,new,national care service / adult social care | collaborative care home support,"NHSR, H & SC",14.0
+2023-24,2024-25,new,nature restoration | nature restoration,WENZE,29.181
+2023-24,2024-25,new,office of the chief economic adviser | office of the chief economic adviser,WENZE,6.15
+2023-24,2024-25,new,offshore wind supply chain | offshore wind,WENZE,41.9
+2023-24,2024-25,new,offshore wind supply chain | offshore wind ft expenditure,WENZE,25.0
+2023-24,2024-25,new,offshore wind supply chain | offshore wind ft income,WENZE,0.0
+2023-24,2024-25,new,organisational readiness | major events,DFM & F,4.725
+2023-24,2024-25,new,other finance | exchequer and finance,DFM & F,9.643
+2023-24,2024-25,new,other finance | finance - financial transactions (expenditure),DFM & F,0.0
+2023-24,2024-25,new,other finance | procurement shared services,DFM & F,18.129
+2023-24,2024-25,new,other finance | public information and engagement,DFM & F,5.5
+2023-24,2024-25,new,other finance | scotland acts - tax implementation and management,DFM & F,3.0
+2023-24,2024-25,new,other finance | scottish futures trust,DFM & F,3.4
+2023-24,2024-25,new,other finance | scottish government capital projects,DFM & F,23.868
+2023-24,2024-25,new,other miscellaneous | justice transformation,JUSTICE,4.055
+2023-24,2024-25,new,police investigation and review commissioner | police investigation and review commissioner,JUSTICE,8.723
+2023-24,2024-25,new,quality and improvement | long covid,"NHSR, H & SC",3.0
+2023-24,2024-25,new,quality and improvement | person centred and participation,"NHSR, H & SC",3.872
+2023-24,2024-25,new,quality and improvement | stroke and thrombectomy,"NHSR, H & SC",17.5
+2023-24,2024-25,new,rail services | enhancement projects,TRANSPORT,146.943
+2023-24,2024-25,new,rail services | network infrastructure,TRANSPORT,488.36
+2023-24,2024-25,new,rail services | rail services,TRANSPORT,965.695
+2023-24,2024-25,new,"recovery, renewal and transformation fund | recovery, renewal and transformation fund",JUSTICE,36.3
+2023-24,2024-25,new,"safe & secure scotland | security, safeguarding, organised crime and veterans",JUSTICE,2.738
+2023-24,2024-25,new,science engagement and advice | science engagement and advice,WENZE,3.025
+2023-24,2024-25,new,scottish funding council | college not for profit (npd) expenditure,E & S,29.3
+2023-24,2024-25,new,skills development scotland | rounding adjustments,E & S,0.0
+2023-24,2024-25,new,skills | education maintenance allowance,E & S,20.7
+2023-24,2024-25,new,skills | skills programmes,E & S,16.236
+2023-24,2024-25,new,social justice | baby box,SJ,9.04
+2023-24,2024-25,new,social security assistance | carer support payment,SJ,411.7
+2023-24,2024-25,new,social security assistance | child winter heating payment,SJ,8.7
+2023-24,2024-25,new,social security assistance | pension age disability payment,SJ,754.9
+2023-24,2024-25,new,social security assistance | pension age winter heating payment,SJ,180.0
+2023-24,2024-25,new,social security assistance | scottish adult disability living allowance,SJ,420.0
+2023-24,2024-25,new,tay road bridge authority | queensferry crossing,TRANSPORT,0.0
+2023-24,2024-25,new,tay road bridge authority | tay road bridge capital grant,TRANSPORT,7.9
+2023-24,2024-25,new,tay road bridge authority | tay road bridge resource grant,TRANSPORT,1.83
+2023-24,2024-25,new,"trunk road network: safety, adaptation, maintenance and improvement | road improvement",TRANSPORT,133.598
+2023-24,2024-25,new,"workforce, infrastructure & digital | jordanhill school",E & S,8.056
+2023-24,2024-25,new,"workforce, infrastructure & digital | jordanhill school indirect capital",E & S,0.3
+2023-24,2024-25,new,"workforce, infrastructure & digital | learning and support -advice and policy",E & S,0.336
+2023-24,2024-25,new,"workforce, infrastructure & digital | school estate",E & S,0.4
+2023-24,2024-25,new,"workforce, infrastructure & digital | schools unitary charges",E & S,81.98
+2023-24,2024-25,new,"workforce, infrastructure & digital | st mary's music school grant payments",E & S,1.6
+2023-24,2024-25,new,"workforce, infrastructure & digital | teacher training",E & S,170.584
+2023-24,2024-25,new,"workforce, infrastructure & digital | teacher's pay",E & S,242.0
+2023-24,2024-25,new,"workforce, infrastructure & digital | technologies for learning",E & S,16.31
+2024-25,2025-26,dropped,agency administration costs | national infrastructure commission,TRANSPORT,0.0
+2024-25,2025-26,dropped,architecture and place | architecture and design scotland,"C,EA & C",1.49
+2024-25,2025-26,dropped,central government grants to local authorities | support for inter island ferries,TRANSPORT,27.8
+2024-25,2025-26,dropped,climate change | land managers' renewables fund,WENZE,0.0
+2024-25,2025-26,dropped,covid funding | allocation of covid consequentials,TRANSPORT,0.0
+2024-25,2025-26,dropped,covid-19 funding and other services (restated) | board resilience,"NHSR, H & SC",12.177
+2024-25,2025-26,dropped,covid-19 funding and other services (restated) | corporate support,"NHSR, H & SC",11.586
+2024-25,2025-26,dropped,covid-19 funding and other services (restated) | empowering communities,"NHSR, H & SC",3.492
+2024-25,2025-26,dropped,covid-19 funding and other services (restated) | forensic medical services (fms) act implementation,"NHSR, H & SC",2.45
+2024-25,2025-26,dropped,covid-19 funding and other services (restated) | health innovation,"NHSR, H & SC",4.06
+2024-25,2025-26,dropped,covid-19 funding and other services (restated) | health research,"NHSR, H & SC",48.333
+2024-25,2025-26,dropped,covid-19 funding and other services (restated) | medical devices - udi and scanning,"NHSR, H & SC",2.2
+2024-25,2025-26,dropped,covid-19 funding and other services (restated) | mesh injured women's support fund,"NHSR, H & SC",2.5
+2024-25,2025-26,dropped,covid-19 funding and other services (restated) | other board services and miscellaneous income,"NHSR, H & SC",-213.61
+2024-25,2025-26,dropped,creative scotland and other arts | creative scotland (cs),"C,EA & C",32.028
+2024-25,2025-26,dropped,creative scotland and other arts | cs depreciation,"C,EA & C",0.574
+2024-25,2025-26,dropped,creative scotland and other arts | cultural project financial transactions (expenditure),"C,EA & C",0.0
+2024-25,2025-26,dropped,creative scotland and other arts | cultural project financial transactions (income),"C,EA & C",0.0
+2024-25,2025-26,dropped,creative scotland and other arts | other arts,"C,EA & C",43.01
+2024-25,2025-26,dropped,"critical safety, maintenance and infrastructure | critical safety, maintenance and infrastructure",TRANSPORT,456.166
+2024-25,2025-26,dropped,"critical safety, maintenance and infrastructure | other expenditure",TRANSPORT,14.002
+2024-25,2025-26,dropped,"critical safety, maintenance and infrastructure | roads depreciation",TRANSPORT,209.5
+2024-25,2025-26,dropped,cultural collections | national galleries of scotland (ngs),"C,EA & C",19.45
+2024-25,2025-26,dropped,cultural collections | national library of scotland (nls),"C,EA & C",16.77
+2024-25,2025-26,dropped,cultural collections | national museums of scotland (nms),"C,EA & C",26.97
+2024-25,2025-26,dropped,cultural collections | ngs capital,"C,EA & C",4.15
+2024-25,2025-26,dropped,cultural collections | ngs depreciation,"C,EA & C",2.5
+2024-25,2025-26,dropped,cultural collections | nls capital,"C,EA & C",5.4
+2024-25,2025-26,dropped,cultural collections | nls depreciation,"C,EA & C",4.3
+2024-25,2025-26,dropped,cultural collections | nms capital,"C,EA & C",2.7
+2024-25,2025-26,dropped,cultural collections | nms depreciation,"C,EA & C",3.919
+2024-25,2025-26,dropped,cultural collections | non national libraries,"C,EA & C",0.665
+2024-25,2025-26,dropped,cultural collections | non national museums,"C,EA & C",3.945
+2024-25,2025-26,dropped,cultural collections | other cultural capital,"C,EA & C",1.1
+2024-25,2025-26,dropped,culture and major events - advice and policy | culture and major events - advice and policy,"C,EA & C",3.621
+2024-25,2025-26,dropped,digital connectivity | connectivity - capital,WENZE,140.2
+2024-25,2025-26,dropped,digital economy | digital economy - resource,WENZE,0.0
+2024-25,2025-26,dropped,digital economy | digital growth fund financial transactions (expenditure),WENZE,0.0
+2024-25,2025-26,dropped,early years | multiple child removals,"NHSR, H & SC",2.0
+2024-25,2025-26,dropped,early years | other below £2m,"NHSR, H & SC",5.059
+2024-25,2025-26,dropped,economic strategy | 1. national strategy for economic transformation and business and better regulation,WENZE,3.707
+2024-25,2025-26,dropped,education and training | other below £2m,"NHSR, H & SC",24.474
+2024-25,2025-26,dropped,employability | fair work and labour strategy,WENZE,3.5
+2024-25,2025-26,dropped,"employability | young person's guarantee, employability and skills",WENZE,0.0
+2024-25,2025-26,dropped,enterprise | business economic network support,WENZE,0.0
+2024-25,2025-26,dropped,general dental services | miscellaneous other dental services,"NHSR, H & SC",6.235
+2024-25,2025-26,dropped,general medical services | other below £2m,"NHSR, H & SC",9.801
+2024-25,2025-26,dropped,government business and constitutional relations | extension of freedom of information coverage,DFM & F,0.03
+2024-25,2025-26,dropped,health improvement and protection | other below £2m,"NHSR, H & SC",31.935
+2024-25,2025-26,dropped,housing support | housing support and homelessness,SJ,62.842
+2024-25,2025-26,dropped,innovation and industries | innovation and industries,WENZE,29.354
+2024-25,2025-26,dropped,innovation and industries | international trade and investment,WENZE,13.012
+2024-25,2025-26,dropped,innovation and industries | low carbon economy,WENZE,0.0
+2024-25,2025-26,dropped,innovation and industries | other support financial transactions (expenditure),WENZE,3.1
+2024-25,2025-26,dropped,innovation and industries | other support financial transactions (income),WENZE,-9.2
+2024-25,2025-26,dropped,local government attainment grant | local government attainment grant,E & S,120.0
+2024-25,2025-26,dropped,local government attainment grant | raising attainment (la resource specific grant),E & S,120.0
+2024-25,2025-26,dropped,local government grants | vacant and derelict land (la capital specific grant),DFM & F,5.0
+2024-25,2025-26,dropped,mental health services | other below £2m,"NHSR, H & SC",10.095
+2024-25,2025-26,dropped,miscellaneous | section 10 funding,JUSTICE,2.85
+2024-25,2025-26,dropped,national care service / adult social care | care inspectorate,"NHSR, H & SC",32.302
+2024-25,2025-26,dropped,national care service / adult social care | collaborative care home support,"NHSR, H & SC",14.0
+2024-25,2025-26,dropped,national care service / adult social care | health and social care integration,"NHSR, H & SC",2.312
+2024-25,2025-26,dropped,national care service / adult social care | hospital at home,"NHSR, H & SC",3.6
+2024-25,2025-26,dropped,national care service / adult social care | independent living fund,"NHSR, H & SC",62.397
+2024-25,2025-26,dropped,national care service / adult social care | other below £2m,"NHSR, H & SC",12.276
+2024-25,2025-26,dropped,national care service / adult social care | short breaks fund,"NHSR, H & SC",8.0
+2024-25,2025-26,dropped,national care service / adult social care | social care support and ncs delivery,"NHSR, H & SC",905.288
+2024-25,2025-26,dropped,national performing companies | national performing companies - current,"C,EA & C",23.596
+2024-25,2025-26,dropped,national police funding and reform | other national funding,JUSTICE,62.528
+2024-25,2025-26,dropped,offender services | community justice service and programme costs,JUSTICE,15.014
+2024-25,2025-26,dropped,offender services | intensive support packages,JUSTICE,0.5
+2024-25,2025-26,dropped,offender services | nationally commissioned community justice services,JUSTICE,31.234
+2024-25,2025-26,dropped,organisational readiness | major events,DFM & F,4.725
+2024-25,2025-26,dropped,organisational readiness | organisational readiness,DFM & F,3.747
+2024-25,2025-26,dropped,other miscellaneous | copfs inspectorate,JUSTICE,0.446
+2024-25,2025-26,dropped,other miscellaneous | hm inspectorate of prisons,JUSTICE,1.169
+2024-25,2025-26,dropped,other miscellaneous | justice analytical work,JUSTICE,4.009
+2024-25,2025-26,dropped,other miscellaneous | justice other,JUSTICE,3.742
+2024-25,2025-26,dropped,other miscellaneous | justice transformation,JUSTICE,4.055
+2024-25,2025-26,dropped,other miscellaneous | ministerial policy development and support,JUSTICE,7.215
+2024-25,2025-26,dropped,other miscellaneous | parole board,JUSTICE,3.405
+2024-25,2025-26,dropped,other miscellaneous | scottish criminal cases review commission,JUSTICE,1.412
+2024-25,2025-26,dropped,other miscellaneous | scottish law commission,JUSTICE,1.216
+2024-25,2025-26,dropped,other miscellaneous | uk supreme court,JUSTICE,0.478
+2024-25,2025-26,dropped,outcomes framework | outcomes framework,"NHSR, H & SC",72.213
+2024-25,2025-26,dropped,pharmaceutical services contractors' remuneration | other below £2m,"NHSR, H & SC",14.903
+2024-25,2025-26,dropped,quality and improvement | genomics,"NHSR, H & SC",2.525
+2024-25,2025-26,dropped,quality and improvement | icu beds,"NHSR, H & SC",0.0
+2024-25,2025-26,dropped,quality and improvement | long covid,"NHSR, H & SC",3.0
+2024-25,2025-26,dropped,quality and improvement | other below £2m,"NHSR, H & SC",20.057
+2024-25,2025-26,dropped,rail services | enhancement projects,TRANSPORT,146.943
+2024-25,2025-26,dropped,rail services | rail development,TRANSPORT,0.0
+2024-25,2025-26,dropped,revenue consequences of npd schemes | revenue consequences of npd schemes,"NHSR, H & SC",75.0
+2024-25,2025-26,dropped,royal and ceremonial | royal and ceremonial,"C,EA & C",0.4
+2024-25,2025-26,dropped,safe & secure scotland | hmfsi - salaries and training,JUSTICE,0.794
+2024-25,2025-26,dropped,safe & secure scotland | hmics,JUSTICE,1.572
+2024-25,2025-26,dropped,safe & secure scotland | scottish veterans commissioner's office,JUSTICE,0.289
+2024-25,2025-26,dropped,"safe & secure scotland | security, safeguarding, organised crime and veterans",JUSTICE,2.738
+2024-25,2025-26,dropped,safe & secure scotland | veterans,JUSTICE,0.901
+2024-25,2025-26,dropped,scottish courts and tribunals service | operating,JUSTICE,148.288
+2024-25,2025-26,dropped,scottish forestry | forest research (cross border services),"RA, LR  & I",4.271
+2024-25,2025-26,dropped,scottish prison service | capital expenditure,JUSTICE,167.0
+2024-25,2025-26,dropped,scottish prison service | operating expenditure,JUSTICE,481.179
+2024-25,2025-26,dropped,support for active travel | support for active travel - capital,TRANSPORT,160.016
+2024-25,2025-26,dropped,support for active travel | support for active travel - current grant,TRANSPORT,36.0
+2024-25,2025-26,dropped,support for sustainable travel | edinburgh tram inquiry,TRANSPORT,0.0
+2024-25,2025-26,dropped,support for sustainable travel | future transport fund - low carbon,TRANSPORT,35.956
+2024-25,2025-26,dropped,support for sustainable travel | support for freight industry,TRANSPORT,0.0
+2024-25,2025-26,dropped,support for sustainable travel | support for sustainable travel - current grant,TRANSPORT,4.5
+2024-25,2025-26,dropped,support for sustainable travel | support for sustainable travel - financial transactions (expenditure),TRANSPORT,0.0
+2024-25,2025-26,dropped,support for sustainable travel | support for sustainable travel - financial transactions (income),TRANSPORT,0.0
+2024-25,2025-26,dropped,support for sustainable travel | travel strategy and innovation,TRANSPORT,9.442
+2024-25,2025-26,dropped,tay road bridge authority | queensferry crossing,TRANSPORT,0.0
+2024-25,2025-26,dropped,third sector | third sector,SJ,21.077
+2024-25,2025-26,dropped,"trunk road network: safety, adaptation, maintenance and improvement | road improvement",TRANSPORT,133.598
+2024-25,2025-26,dropped,zero waste | zero waste - financial transactions (income),WENZE,0.0
+2024-25,2025-26,new,architecture and design scotland | architecture and design scotland,CEAC,1.474
+2024-25,2025-26,new,central government grants to local authorities | climate emergency,FLG,40.0
+2024-25,2025-26,new,central government grants to local authorities | inter-island connectivity,FLG,56.4
+2024-25,2025-26,new,central government grants to local authorities | local government grants,FLG,67.605
+2024-25,2025-26,new,central government grants to local authorities | vacant and derelict land (la capital specific grant),FLG,7.605
+2024-25,2025-26,new,civil law and legal systems | access to justice / adr mediation,J&HA,0.765
+2024-25,2025-26,new,civil law and legal systems | civil law : private and family,J&HA,1.443
+2024-25,2025-26,new,civil law and legal systems | copfs inspectorate,J&HA,0.459
+2024-25,2025-26,new,civil law and legal systems | legal systems and sponsorship,J&HA,0.258
+2024-25,2025-26,new,civil law and legal systems | ministerial policy development and support,J&HA,8.08
+2024-25,2025-26,new,civil law and legal systems | scottish criminal cases review commission,J&HA,1.444
+2024-25,2025-26,new,civil law and legal systems | scottish law commission,J&HA,1.25
+2024-25,2025-26,new,civil law and legal systems | uk supreme court,J&HA,0.5
+2024-25,2025-26,new,creative scotland | creative scotland multi-year funding,CEAC,53.862
+2024-25,2025-26,new,creative scotland | creative scotland operating costs,CEAC,4.77
+2024-25,2025-26,new,creative scotland | cs depreciation,CEAC,0.363
+2024-25,2025-26,new,creative scotland | screen scotland,CEAC,11.25
+2024-25,2025-26,new,creative scotland | youth music initiative,CEAC,9.785
+2024-25,2025-26,new,"critical safety, maintenance and infrastructure | adaptation and resilience",Transport,71.742
+2024-25,2025-26,new,"critical safety, maintenance and infrastructure | bridge strengthening and repairs",Transport,120.0
+2024-25,2025-26,new,"critical safety, maintenance and infrastructure | other trunk road expenditure",Transport,14.282
+2024-25,2025-26,new,"critical safety, maintenance and infrastructure | road safety",Transport,28.107
+2024-25,2025-26,new,"critical safety, maintenance and infrastructure | routine and winter maintenance",Transport,158.786
+2024-25,2025-26,new,"critical safety, maintenance and infrastructure | trunk road depreciation",Transport,192.5
+2024-25,2025-26,new,"critical safety, maintenance and infrastructure | trunk roads structural repairs",Transport,146.96
+2024-25,2025-26,new,digital connectivity | connectivity - capital (expenditure),DMFEG,97.53
+2024-25,2025-26,new,digital connectivity | connectivity - capital (income),DMFEG,-67.7
+2024-25,2025-26,new,early years | other spend,HSC,6.039
+2024-25,2025-26,new,economic strategy | business engagement and national strategy for economic transformation,DMFEG,4.407
+2024-25,2025-26,new,education and training | other spend,HSC,26.169
+2024-25,2025-26,new,employability | fair work and labour market strategy,DMFEG,3.516
+2024-25,2025-26,new,fuel poverty and housing quality | scottish fuel poverty advisory panel,Social Justice,0.3
+2024-25,2025-26,new,general medical services | other spend,HSC,5.994
+2024-25,2025-26,new,health improvement and protection | innovation adoption fund,HSC,5.0
+2024-25,2025-26,new,health improvement and protection | other spend,HSC,31.096
+2024-25,2025-26,new,health improvement and protection | prisons healthcare,HSC,4.435
+2024-25,2025-26,new,housing support | discretionary housing payments administration,Social Justice,2.2
+2024-25,2025-26,new,housing support | housing support,Social Justice,72.148
+2024-25,2025-26,new,"innovation, entreprenurship and international trade and investment | financial transaction support - scottish growth scheme (expenditure)",DMFEG,6.825
+2024-25,2025-26,new,"innovation, entreprenurship and international trade and investment | financial transaction support - scottish growth scheme (income)",DMFEG,-14.925
+2024-25,2025-26,new,"innovation, entreprenurship and international trade and investment | innovation, enterprise and entrepreneurship",DMFEG,43.18
+2024-25,2025-26,new,"innovation, entreprenurship and international trade and investment | international trade and investment",DMFEG,14.229
+2024-25,2025-26,new,"innovation, entreprenurship and international trade and investment | low carbon economy",DMFEG,0.0
+2024-25,2025-26,new,"innovation, entreprenurship and international trade and investment | social enterprise",DMFEG,6.269
+2024-25,2025-26,new,justice analytical services | justice analytical work,J&HA,4.756
+2024-25,2025-26,new,justice transformation | justice projects,J&HA,1.076
+2024-25,2025-26,new,justice transformation | justice transformation,J&HA,4.055
+2024-25,2025-26,new,local government grant | local government grant,E&S,120.0
+2024-25,2025-26,new,local government grant | raising attainment (la resource specific grant),E&S,120.0
+2024-25,2025-26,new,low carbon programme | edinburgh tram inquiry,Transport,0.0
+2024-25,2025-26,new,low carbon programme | low carbon programmes,Transport,54.4
+2024-25,2025-26,new,low carbon programme | travel strategy and innovation,Transport,34.2
+2024-25,2025-26,new,low carbon transport loan schemes | low carbon transport loan schemes expenditure,Transport,20.0
+2024-25,2025-26,new,low carbon transport loan schemes | low carbon transport loan schemes income,Transport,-30.0
+2024-25,2025-26,new,major events | major events,DMFEG,6.354
+2024-25,2025-26,new,mental health services | other spend,HSC,11.621
+2024-25,2025-26,new,miscellaneous other services and resource income | board resilience,HSC,11.177
+2024-25,2025-26,new,miscellaneous other services and resource income | corporate support,HSC,11.959
+2024-25,2025-26,new,miscellaneous other services and resource income | empowering communities,HSC,2.38
+2024-25,2025-26,new,miscellaneous other services and resource income | forensic medical services (fms) act implementation,HSC,2.45
+2024-25,2025-26,new,miscellaneous other services and resource income | health innovation,HSC,4.06
+2024-25,2025-26,new,miscellaneous other services and resource income | health research,HSC,78.333
+2024-25,2025-26,new,miscellaneous other services and resource income | medical devices - udi and scanning,HSC,2.2
+2024-25,2025-26,new,miscellaneous other services and resource income | mesh injured women's support fund,HSC,2.5
+2024-25,2025-26,new,miscellaneous other services and resource income | other board services and miscellaneous income,HSC,-149.342
+2024-25,2025-26,new,national cultural collections | national galleries of scotland (ngs),CEAC,21.207
+2024-25,2025-26,new,national cultural collections | national library of scotland (nls),CEAC,17.767
+2024-25,2025-26,new,national cultural collections | national museums of scotland (nms),CEAC,28.716
+2024-25,2025-26,new,national cultural collections | ngs capital,CEAC,6.2
+2024-25,2025-26,new,national cultural collections | ngs depreciation,CEAC,3.6
+2024-25,2025-26,new,national cultural collections | nls capital,CEAC,2.7
+2024-25,2025-26,new,national cultural collections | nls depreciation,CEAC,4.5
+2024-25,2025-26,new,national cultural collections | nms capital,CEAC,1.85
+2024-25,2025-26,new,national cultural collections | nms depreciation,CEAC,3.828
+2024-25,2025-26,new,national cultural collections | non national libraries,CEAC,0.935
+2024-25,2025-26,new,national cultural collections | non national museums,CEAC,5.495
+2024-25,2025-26,new,national cultural collections | other cultural capital,CEAC,8.0
+2024-25,2025-26,new,national performing companies | national theatre of scotland,CEAC,4.53
+2024-25,2025-26,new,national performing companies | royal scottish national orchestra (rsno),CEAC,4.403
+2024-25,2025-26,new,national performing companies | scottish ballet,CEAC,4.724
+2024-25,2025-26,new,national performing companies | scottish chamber orchestra,CEAC,2.297
+2024-25,2025-26,new,national performing companies | scottish opera,CEAC,8.653
+2024-25,2025-26,new,offender services | community justice services and programme costs,J&HA,67.319
+2024-25,2025-26,new,offender services | hm inspectorate of prisons,J&HA,1.27
+2024-25,2025-26,new,offender services | parole board,J&HA,3.8
+2024-25,2025-26,new,organisational readiness | strategy and delivery,DMFEG,7.745
+2024-25,2025-26,new,other arts and activity | culture arts delivery and policy,CEAC,4.52
+2024-25,2025-26,new,other arts and activity | other arts and activity,CEAC,17.649
+2024-25,2025-26,new,other arts and activity | sistema,CEAC,2.678
+2024-25,2025-26,new,other arts and activity | v&a dundee,CEAC,3.8
+2024-25,2025-26,new,other finance | extension of freedom of information coverage,FLG,0.049
+2024-25,2025-26,new,other police funding | hmics,J&HA,1.62
+2024-25,2025-26,new,other police funding | other police funding,J&HA,59.058
+2024-25,2025-26,new,pharmaceutical services contractors' remuneration | other spend,HSC,14.213
+2024-25,2025-26,new,quality and improvement | diagnostics & genomics,HSC,5.254
+2024-25,2025-26,new,"quality and improvement | long covid, me, chronic fatigue and other similar conditions",HSC,7.586
+2024-25,2025-26,new,quality and improvement | long term conditions,HSC,10.595
+2024-25,2025-26,new,quality and improvement | other spend,HSC,14.477
+2024-25,2025-26,new,rail services | rail infrastructure improvement and rolling stock projects,Transport,158.588
+2024-25,2025-26,new,reform and improvement measures | reform and improvement measures,HSC,100.0
+2024-25,2025-26,new,safer and stronger communities | hmfsi - salaries and training,J&HA,0.818
+2024-25,2025-26,new,scottish courts and tribunals service | resource,J&HA,157.382
+2024-25,2025-26,new,scottish forestry | tri-party cross border agreement,RALRI,4.73
+2024-25,2025-26,new,scottish prison service | capital,J&HA,355.0
+2024-25,2025-26,new,scottish prison service | resource,J&HA,526.05
+2024-25,2025-26,new,secure scotland and veterans | scottish veterans commissioner's office,J&HA,0.298
+2024-25,2025-26,new,"secure scotland and veterans | security, safeguarding, organised crime and veterans",J&HA,3.214
+2024-25,2025-26,new,secure scotland and veterans | veterans,J&HA,0.901
+2024-25,2025-26,new,social care support | care inspectorate,HSC,37.764
+2024-25,2025-26,new,social care support | collaborative care home support,HSC,14.015
+2024-25,2025-26,new,social care support | health and social care integration,HSC,2.312
+2024-25,2025-26,new,social care support | hospital at home,HSC,3.6
+2024-25,2025-26,new,social care support | independent living fund,HSC,75.797
+2024-25,2025-26,new,social care support | other spend,HSC,23.311
+2024-25,2025-26,new,social care support | short breaks fund,HSC,13.0
+2024-25,2025-26,new,social care support | social care support and ncs delivery,HSC,658.509
+2024-25,2025-26,new,support for active and sustainable travel | support for active and sustainable travel,Transport,164.8
+2024-25,2025-26,new,third sector funding | section 10 funding,J&HA,8.2
+2024-25,2025-26,new,third sector infrastructure and development | third sector,Social Justice,14.132
+2024-25,2025-26,new,"trunk road network: safety, adaptation, maintenance and improvement | capital land and works",Transport,157.476
+2024-25,2025-26,new,zero waste scotland | zws capital,NZE,0.0
+2024-25,2025-26,new,zero waste scotland | zws resource - depreciation,NZE,0.0
+2024-25,2025-26,new,zero waste scotland | zws resource - other,NZE,6.1
+2024-25,2025-26,new,zero waste scotland | zws resource - staff costs,NZE,10.3
+2025-26,2026-27,dropped,agricultural transformation | agricultural transformation fund,RALRI,23.0
+2025-26,2026-27,dropped,alcohol and drugs policy | national mission on drugs,HSC,60.0
+2025-26,2026-27,dropped,care experience - whole family wellbeing | improving lives for people with care experience,E&S,0.0
+2025-26,2026-27,dropped,cities investment and strategy | cities investment and strategy,DMFEG,214.95
+2025-26,2026-27,dropped,civil law and legal systems | legal systems and sponsorship,J&HA,0.258
+2025-26,2026-27,dropped,climate change | climate action and policy,NZE,57.019
+2025-26,2026-27,dropped,climate change | just transition fund,NZE,15.9
+2025-26,2026-27,dropped,community led local delivery | community led local delivery,RALRI,9.0
+2025-26,2026-27,dropped,creating positive futures | children & young people improvement collaborative,E&S,1.265
+2025-26,2026-27,dropped,creating positive futures | children young people families early intervention fund (cypfeif) and (cypfal) fund,E&S,18.25
+2025-26,2026-27,dropped,"creating positive futures | parenting, play & family support",E&S,4.241
+2025-26,2026-27,dropped,criminal injuries compensation | administration costs,J&HA,2.609
+2025-26,2026-27,dropped,digital health & care | other below £2m,HSC,4.971
+2025-26,2026-27,dropped,early years | family nurse partnership (fnp),HSC,17.5
+2025-26,2026-27,dropped,early years | ivf,HSC,3.8
+2025-26,2026-27,dropped,economic strategy | business engagement and national strategy for economic transformation,DMFEG,4.407
+2025-26,2026-27,dropped,education and training | bursary (nursing & midwifery),HSC,117.836
+2025-26,2026-27,dropped,education and training | district nurses,HSC,11.133
+2025-26,2026-27,dropped,education and training | medical postgraduates,HSC,58.332
+2025-26,2026-27,dropped,education and training | medical undergraduates,HSC,74.692
+2025-26,2026-27,dropped,education and training | nursing workload & workforce capacity building,HSC,3.71
+2025-26,2026-27,dropped,education and training | paramedics bursaries,HSC,10.0
+2025-26,2026-27,dropped,education and training | pre-reg. nursing & midwifery training,HSC,109.367
+2025-26,2026-27,dropped,education reform | scottish qualifications authority,E&S,24.119
+2025-26,2026-27,dropped,education reform | scottish qualifications authority - capital,E&S,8.495
+2025-26,2026-27,dropped,education reform | sqa development /accommodation costs,E&S,3.6
+2025-26,2026-27,dropped,energy | energy - energy industries,NZE,69.086
+2025-26,2026-27,dropped,"energy | onshore electricity, strategy and consents",NZE,-0.95
+2025-26,2026-27,dropped,enterprise | self-isolation support grants,DMFEG,0.0
+2025-26,2026-27,dropped,forestry and land scotland | capital,RALRI,11.6
+2025-26,2026-27,dropped,forestry and land scotland | resource,RALRI,15.6
+2025-26,2026-27,dropped,fuel poverty and housing quality | fuel poverty and housing quality,Social Justice,1.905
+2025-26,2026-27,dropped,fuel poverty and housing quality | scottish fuel poverty advisory panel,Social Justice,0.3
+2025-26,2026-27,dropped,governance and reform | covid recovery,FLG,0.0
+2025-26,2026-27,dropped,green economy | green economy,NZE,0.0
+2025-26,2026-27,dropped,green economy | green growth accelerator,NZE,0.0
+2025-26,2026-27,dropped,green economy | green jobs fund,NZE,0.0
+2025-26,2026-27,dropped,health improvement and protection | gender identity and healthcare access,HSC,2.0
+2025-26,2026-27,dropped,housing support | discretionary housing payments,Social Justice,97.05
+2025-26,2026-27,dropped,housing support | discretionary housing payments administration,Social Justice,2.2
+2025-26,2026-27,dropped,housing support | housing support,Social Justice,72.148
+2025-26,2026-27,dropped,"innovation, entreprenurship and international trade and investment | financial transaction support - scottish growth scheme (expenditure)",DMFEG,6.825
+2025-26,2026-27,dropped,"innovation, entreprenurship and international trade and investment | financial transaction support - scottish growth scheme (income)",DMFEG,-14.925
+2025-26,2026-27,dropped,"innovation, entreprenurship and international trade and investment | innovation, enterprise and entrepreneurship",DMFEG,43.18
+2025-26,2026-27,dropped,"innovation, entreprenurship and international trade and investment | international trade and investment",DMFEG,14.229
+2025-26,2026-27,dropped,"innovation, entreprenurship and international trade and investment | low carbon economy",DMFEG,0.0
+2025-26,2026-27,dropped,"innovation, entreprenurship and international trade and investment | social enterprise",DMFEG,6.269
+2025-26,2026-27,dropped,international and european relations | humanitarian aid,CEAC,0.0
+2025-26,2026-27,dropped,international and european relations | international development administration,CEAC,0.0
+2025-26,2026-27,dropped,judiciary | other costs,J&HA,4.7
+2025-26,2026-27,dropped,judiciary | staff costs,J&HA,0.95
+2025-26,2026-27,dropped,legal aid | administration,J&HA,22.45
+2025-26,2026-27,dropped,legal aid | fund,J&HA,155.548
+2025-26,2026-27,dropped,local government gaelic grant | gaelic (la resource specific grant),DMFEG,4.478
+2025-26,2026-27,dropped,local government gaelic grant | local government gaelic grant,DMFEG,4.478
+2025-26,2026-27,dropped,miscellaneous other services and resource income | empowering communities,HSC,2.38
+2025-26,2026-27,dropped,miscellaneous other services and resource income | forensic medical services (fms) act implementation,HSC,2.45
+2025-26,2026-27,dropped,office of chief social work adviser | scottish social services council resource,E&S,15.617
+2025-26,2026-27,dropped,office of chief social work adviser | workforce development,E&S,39.092
+2025-26,2026-27,dropped,offshore wind supply chain | offshore wind,NZE,162.5
+2025-26,2026-27,dropped,offshore wind supply chain | offshore wind ft expenditure,NZE,0.0
+2025-26,2026-27,dropped,offshore wind supply chain | offshore wind ft income,NZE,0.0
+2025-26,2026-27,dropped,other finance | extension of freedom of information coverage,FLG,0.049
+2025-26,2026-27,dropped,other pillar 1 payments | other pillar 1 payments,RALRI,50.7
+2025-26,2026-27,dropped,ppp payments | transport ppp finance charge/ capital,Transport,26.783
+2025-26,2026-27,dropped,ppp payments | transport ppp unitary charge - finance charge/interest payable,Transport,66.636
+2025-26,2026-27,dropped,ppp payments | transport ppp unitary charge - service element,Transport,39.966
+2025-26,2026-27,dropped,"quality and improvement | long covid, me, chronic fatigue and other similar conditions",HSC,7.586
+2025-26,2026-27,dropped,"recovery, renewal and transformation fund | recovery, renewal and transformation fund",J&HA,20.3
+2025-26,2026-27,dropped,regeneration | regeneration programmes - ft income,DMFEG,0.0
+2025-26,2026-27,dropped,scottish courts and tribunals service | capital,J&HA,19.6
+2025-26,2026-27,dropped,scottish courts and tribunals service | resource,J&HA,157.382
+2025-26,2026-27,dropped,scottish fire and rescue service | capital,J&HA,47.0
+2025-26,2026-27,dropped,scottish fire and rescue service | resource,J&HA,365.162
+2025-26,2026-27,dropped,scottish forestry | ec receipts,RALRI,0.0
+2025-26,2026-27,dropped,scottish forestry | tri-party cross border agreement,RALRI,4.73
+2025-26,2026-27,dropped,scottish funding council | college not for profit (npd) expenditure,E&S,31.632
+2025-26,2026-27,dropped,scottish police authority | capital,J&HA,75.0
+2025-26,2026-27,dropped,scottish police authority | resource,J&HA,1545.858
+2025-26,2026-27,dropped,scottish prison service | capital,J&HA,355.0
+2025-26,2026-27,dropped,scottish prison service | resource,J&HA,526.05
+2025-26,2026-27,dropped,"secure scotland and veterans | security, safeguarding, organised crime and veterans",J&HA,3.214
+2025-26,2026-27,dropped,social care support | social care support and ncs delivery,HSC,658.509
+2025-26,2026-27,dropped,social security assistance | carer's allowance supplement,Social Justice,62.0
+2025-26,2026-27,dropped,"social security | social security advice, policy and programme",Social Justice,178.22
+2025-26,2026-27,dropped,south of scotland enterprise | south of scotland enterprise,DMFEG,29.137
+2025-26,2026-27,dropped,south of scotland enterprise | south of scotland enterprise ft income,DMFEG,0.0
+2025-26,2026-27,dropped,"strategic policy, research and sponsorship | contract research fund",RALRI,0.0
+2025-26,2026-27,dropped,technical assistance | technical assistance,RALRI,0.85
+2025-26,2026-27,dropped,ukrainian resettlement | rounding adjustments,Social Justice,0.0
+2025-26,2026-27,dropped,ukrainian resettlement | ukrainian resettlement,Social Justice,18.155
+2025-26,2026-27,dropped,victim/witness support | support for victims and witnesses,J&HA,26.09
+2025-26,2026-27,dropped,"workforce, infrastructure & digital | teacher's pay",E&S,243.8
+2025-26,2026-27,dropped,zero waste | zero waste,NZE,23.2
+2025-26,2026-27,new,agricultural transformation | agricultural modernisation fund,"RA, LR  & I",26.0
+2025-26,2026-27,new,central government grants to local authorities | gaelic (la resource specific grant),DFMEG,4.55
+2025-26,2026-27,new,central government grants to local authorities | local government gaelic grant,DFMEG,4.55
+2025-26,2026-27,new,central government grants to local authorities | supports for inter-island ferries,TRANSPORT,0.0
+2025-26,2026-27,new,circular economy | circular economy,CAE,15.12
+2025-26,2026-27,new,city and region investment & strategy | city and region investment & strategy,DFMEG,215.525
+2025-26,2026-27,new,civil law and legal systems | tribunals & judicial policy and sponsorship costs,JUSTICE,0.258
+2025-26,2026-27,new,community led local development | community led local development,"RA, LR  & I",9.3
+2025-26,2026-27,new,creating positive futures | early child development - education,E & S,24.19
+2025-26,2026-27,new,criminal injuries compensation | criminal injuries administration costs,JUSTICE,2.609
+2025-26,2026-27,new,digital health & care | other spend,H & S,4.971
+2025-26,2026-27,new,discretionary housing payments | discretionary housing payments,SJ,106.35
+2025-26,2026-27,new,discretionary housing payments | discretionary housing payments administration,SJ,2.2
+2025-26,2026-27,new,domestic climate change | domestic climate change policy,CAE,21.675
+2025-26,2026-27,new,domestic climate change | just transition fund,CAE,15.9
+2025-26,2026-27,new,economic strategy | better regulation and business engagement,DFMEG,6.759
+2025-26,2026-27,new,education and training | bursaries and pre-reg. nursing & midwifery training,H & S,219.198
+2025-26,2026-27,new,education and training | medical under/post graduates,H & S,66.327
+2025-26,2026-27,new,education reform | qs development / accommodation costs,E & S,3.6
+2025-26,2026-27,new,education reform | qualifications scotland,E & S,25.039
+2025-26,2026-27,new,education reform | qualifications scotland - capital,E & S,3.0
+2025-26,2026-27,new,energy efficiency and decarbonisation | rounding adjustments,Housing,0.0
+2025-26,2026-27,new,energy transitions | energy transitions,CAE,45.455
+2025-26,2026-27,new,"energy transitions | onshore electricity, strategy and consents",CAE,-5.75
+2025-26,2026-27,new,"equality, inclusion and human rights | refugees and resettlement",SJ,16.162
+2025-26,2026-27,new,european regional development funds | erdf central government spend,DFMEG,0.0
+2025-26,2026-27,new,european regional development funds | erdf central government spend - ec income,DFMEG,0.0
+2025-26,2026-27,new,european regional development funds | erdf grants to local authorities,DFMEG,0.0
+2025-26,2026-27,new,european regional development funds | erdf grants to local authorities - ec income,DFMEG,0.0
+2025-26,2026-27,new,european structural funds 2014-20 programmes | esf central government spend,DFMEG,0.0
+2025-26,2026-27,new,european structural funds 2014-20 programmes | esf central government spend - ec income,DFMEG,0.0
+2025-26,2026-27,new,european structural funds 2014-20 programmes | esf grants to local authorities,DFMEG,0.0
+2025-26,2026-27,new,european structural funds 2014-20 programmes | esf grants to local authorities - ec income,DFMEG,0.0
+2025-26,2026-27,new,forestry and land scotland | fls capital,"RA, LR  & I",1.6
+2025-26,2026-27,new,forestry and land scotland | fls resource,"RA, LR  & I",16.234
+2025-26,2026-27,new,hm inspectorate of education | hm inspectorate of education,E & S,13.37
+2025-26,2026-27,new,"housing support, fuel poverty and housing quality | fuel poverty and housing quality",Housing,2.219
+2025-26,2026-27,new,"housing support, fuel poverty and housing quality | housing support",Housing,46.857
+2025-26,2026-27,new,"innovation, entrepreneurship and international trade and investment | financial transaction support (expenditure)",DFMEG,5.0
+2025-26,2026-27,new,"innovation, entrepreneurship and international trade and investment | financial transaction support (income)",DFMEG,-11.231
+2025-26,2026-27,new,"innovation, entrepreneurship and international trade and investment | innovation, enterprise and entrepreneurship",DFMEG,45.384
+2025-26,2026-27,new,"innovation, entrepreneurship and international trade and investment | international trade and investment",DFMEG,15.316
+2025-26,2026-27,new,"innovation, entrepreneurship and international trade and investment | low carbon economy",DFMEG,0.0
+2025-26,2026-27,new,"innovation, entrepreneurship and international trade and investment | social enterprise",DFMEG,6.269
+2025-26,2026-27,new,international climate change | international climate change,CAE,12.7
+2025-26,2026-27,new,judiciary | judicial sponsorship - staff costs,JUSTICE,0.99
+2025-26,2026-27,new,judiciary | tribunals and judicial policy costs,JUSTICE,3.5
+2025-26,2026-27,new,legal aid | legal aid administration,JUSTICE,23.967
+2025-26,2026-27,new,legal aid | legal aid fund,JUSTICE,170.498
+2025-26,2026-27,new,office of the scottish charity regulator | rounding adjustments,SJ,0.0
+2025-26,2026-27,new,offshore wind | offshore wind ft expenditure,CAE,0.0
+2025-26,2026-27,new,offshore wind | offshore wind ft income,CAE,0.0
+2025-26,2026-27,new,offshore wind | offshore wind investment,CAE,93.0
+2025-26,2026-27,new,offshore wind | offshore wind programme,CAE,17.215
+2025-26,2026-27,new,other arts and activity | museum futures programme,"C,EA & C",4.0
+2025-26,2026-27,new,other arts and activity | royal and ceremonial,"C,EA & C",0.4
+2025-26,2026-27,new,other finance | scottish bonds programme,Local Gov & Finance,2.1
+2025-26,2026-27,new,other finance | sft - investment and other income,Local Gov & Finance,0.0
+2025-26,2026-27,new,pillar 1 - other payments | other pillar 1 payments,"RA, LR  & I",51.65
+2025-26,2026-27,new,quality and improvement | hospices,H & S,6.548
+2025-26,2026-27,new,regeneration | regeneration programmes - capital income,DFMEG,-12.0
+2025-26,2026-27,new,revenue consequences of npd schemes | revenue consequences of npd schemes,H & S,0.0
+2025-26,2026-27,new,scottish courts and tribunals service | scottish courts and tribunals service - capital,JUSTICE,18.7
+2025-26,2026-27,new,scottish courts and tribunals service | scottish courts and tribunals service - resource,JUSTICE,193.155
+2025-26,2026-27,new,scottish fire and rescue service | scottish fire and rescue service - capital,JUSTICE,48.4
+2025-26,2026-27,new,scottish fire and rescue service | scottish fire and rescue service - resource,JUSTICE,387.562
+2025-26,2026-27,new,scottish forestry | forest research (cross border services),"RA, LR  & I",4.73
+2025-26,2026-27,new,scottish funding council | colleges - public private partnerships - infrastructure investment,E & S,32.58
+2025-26,2026-27,new,scottish police authority | scottish police authority - capital,JUSTICE,86.3
+2025-26,2026-27,new,scottish police authority | scottish police authority - resource,JUSTICE,1642.655
+2025-26,2026-27,new,scottish prison service | scottish prison service - capital,JUSTICE,458.49
+2025-26,2026-27,new,scottish prison service | scottish prison service - resource,JUSTICE,553.808
+2025-26,2026-27,new,secure scotland and veterans | safe and secure scotland,JUSTICE,2.743
+2025-26,2026-27,new,social care support | social care support,H & S,279.38
+2025-26,2026-27,new,social justice | whole family support,SJ,50.0
+2025-26,2026-27,new,social security assistance | two child limit payment,SJ,0.0
+2025-26,2026-27,new,social security | social security policy and delivery,SJ,31.54
+2025-26,2026-27,new,south of scotland enterprise agency | south of scotland enterprise,DFMEG,32.168
+2025-26,2026-27,new,south of scotland enterprise agency | south of scotland enterprise ft income,DFMEG,0.0
+2025-26,2026-27,new,technical assistance | scottish rural network,"RA, LR  & I",0.87
+2025-26,2026-27,new,transport public private partnerships - infrastructure investment | transport ppp finance charge/ capital,TRANSPORT,26.783
+2025-26,2026-27,new,transport public private partnerships - infrastructure investment | transport ppp unitary charge - finance charge/interest payable,TRANSPORT,80.036
+2025-26,2026-27,new,transport public private partnerships - infrastructure investment | transport ppp unitary charge - service element,TRANSPORT,39.966
+2025-26,2026-27,new,victim and witness support | support for victims and witnesses,JUSTICE,25.89
+2025-26,2026-27,new,workforce development | national social work agency,E & S,6.092
+2025-26,2026-27,new,workforce development | scottish social services council resource,E & S,15.804
+2025-26,2026-27,new,workforce development | workforce development (real living wage),E & S,41.0

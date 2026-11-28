@@ -1,0 +1,103 @@
+old_portfolio,level2,y2026_27,y2027_28,y2028_29,y2029_30_cap_ft,new_portfolio,method
+Health and Social Care,Health and Social Care,21928.1,22762.6,23871.8,0.0,Health and Care,old portfolio moves wholly
+Health and Social Care,Food Standards Scotland,23.7,23.7,23.7,0.0,Health and Care,old portfolio moves wholly
+Health and Social Care,TOTAL Health and Social Care*,21951.8,22786.3,23895.5,0.0,,total row
+Finance and Local Government,Local Government,14782.6,14771.8,14773.3,0.0,"Deputy First Minister, Finance and Local Government",level2 name
+Finance and Local Government,Scottish Public Pension Agency,38.1,37.3,38.6,0.0,(separate body),listed outside portfolios in ABR
+Finance and Local Government,Finance,75.2,67.3,67.3,0.0,SPLIT: DFM Finance and LG / Public Service Reform,manual: Other Finance split in ABR
+Finance and Local Government,Planning,10.2,9.5,9.5,0.0,"Deputy First Minister, Finance and Local Government",level2 name
+Finance and Local Government,Governance and Reform,34.9,4.7,4.7,0.0,Public Service Reform,level2 name
+Finance and Local Government,Consumer Policy and Advice,0.5,0.5,0.5,0.0,Public Service Reform,level2 name
+Finance and Local Government,Accountant in Bankruptcy,2.1,1.7,1.6,0.0,Public Service Reform,level2 name
+Finance and Local Government,Registers of Scotland,3.0,0.0,1.7,0.0,(separate body),listed outside portfolios in ABR
+Finance and Local Government,Revenue Scotland,13.4,14.2,14.9,0.0,(separate body),listed outside portfolios in ABR
+Finance and Local Government,Scottish Fiscal Commission,3.1,3.2,3.2,0.0,(separate body),listed outside portfolios in ABR
+Finance and Local Government,Consumer Scotland,4.6,4.3,4.3,0.0,(separate body),listed outside portfolios in ABR
+Finance and Local Government,Corporate Running Costs,211.0,195.4,194.1,0.0,"Deputy First Minister, Finance and Local Government",level2 name
+Finance and Local Government,Financial Transactions Repayments,25.0,25.0,25.0,0.0,"Deputy First Minister, Finance and Local Government",level2 name
+Finance and Local Government,TOTAL FLG,15203.7,15134.9,15138.6,0.0,,total row
+Social Justice,Third Sector Infrastructure and Development,14.2,14.3,14.3,0.0,Social Justice and Housing,level2 name
+Social Justice,Discretionary Housing Payments,108.6,117.7,124.3,0.0,Social Justice and Housing,level2 name
+Social Justice,Tackling Child Poverty and Social Justice,163.4,158.5,167.6,0.0,Social Justice and Housing,level2 name
+Social Justice,Office of the Scottish Charity Regulator,3.8,3.9,4.0,0.0,Social Justice and Housing,old portfolio moves wholly
+Social Justice,"Equality, Inclusion and Human Rights",72.0,70.8,70.8,0.0,Social Justice and Housing,level2 name
+Social Justice,Social Security,431.6,415.4,384.4,0.0,Social Justice and Housing,level2 name
+Social Justice,Social Security Assistance,7230.8,7705.2,8110.3,0.0,Social Justice and Housing,level2 name
+Social Justice,TOTAL Social Justice,8024.3,8485.7,8875.7,0.0,,total row
+Education and Skills,Learning,530.6,554.6,554.8,0.0,"Education, Culture and Gaelic",level2 name
+Education and Skills,Education Reform,84.7,84.9,84.7,0.0,"Education, Culture and Gaelic",level2 name
+Education and Skills,Education Scotland,17.3,17.5,17.3,0.0,"Education, Culture and Gaelic",level2 name
+Education and Skills,Children and Families,345.8,371.4,373.2,0.0,"Education, Culture and Gaelic",level2 name
+Education and Skills,Higher Education and Student Support,313.1,308.2,308.1,0.0,"Education, Culture and Gaelic",level2 name
+Education and Skills,Scottish Funding Council,2010.6,2004.7,2000.6,0.0,"Education, Culture and Gaelic",level2 name
+Education and Skills,Lifelong Learning and Skills,254.0,253.2,253.5,0.0,"Education, Culture and Gaelic",level2 name
+Education and Skills,TOTAL Education & Skills,3556.1,3594.5,3592.1,0.0,,total row
+Justice and Home Affairs,Community Justice,102.2,102.2,102.2,0.0,Justice,old portfolio moves wholly
+Justice and Home Affairs,Judiciary,49.1,49.1,49.1,0.0,Justice,level2 name
+Justice and Home Affairs,Criminal Injuries Compensation,22.9,22.9,22.9,0.0,Justice,level2 name
+Justice and Home Affairs,Legal Aid,187.0,186.8,186.8,0.0,Justice,level2 name
+Justice and Home Affairs,Police Central Government,85.7,95.1,98.5,0.0,Justice,level2 name
+Justice and Home Affairs,Safer and Stronger Communities,7.1,7.1,7.1,0.0,Justice,level2 name
+Justice and Home Affairs,Police and Fire Pensions,358.6,358.6,358.6,0.0,Justice,level2 name
+Justice and Home Affairs,Scottish Prison Service,967.7,773.4,579.5,0.0,Justice,level2 name
+Justice and Home Affairs,Justice Analysis and Digital Transformation,10.4,10.4,10.4,0.0,Justice,level2 name
+Justice and Home Affairs,Civil Law and Legal System,13.9,13.9,13.9,0.0,Justice,old portfolio moves wholly
+Justice and Home Affairs,Secure Scotland and Veterans,4.0,4.0,4.0,0.0,Justice,level2 name
+Justice and Home Affairs,Victims and Witness Support,25.9,26.6,26.6,0.0,Justice,old portfolio moves wholly
+Justice and Home Affairs,Scottish Police Authority,1652.4,1651.1,1644.1,0.0,Justice,level2 name
+Justice and Home Affairs,Scottish Fire and Rescue Service,402.0,406.6,404.6,0.0,Justice,level2 name
+Justice and Home Affairs,Scottish Courts and Tribunals Service,172.2,183.1,172.2,0.0,Justice,old portfolio moves wholly
+Justice and Home Affairs,TOTAL Justice and Home Affairs,4061.0,3890.8,3680.4,0.0,,total row
+Transport,Rail Services,1495.3,1491.9,1466.5,0.0,"Economy, Tourism and Transport",level2 name
+Transport,Concessionary Fares and Bus Services,528.3,523.5,529.8,0.0,"Economy, Tourism and Transport",level2 name
+Transport,"Sustainable Travel, Low Carbon and Other Transport Policy",356.6,324.1,411.0,0.0,"Economy, Tourism and Transport",old portfolio moves wholly
+Transport,"Trunk Road Network: Safety, Adaptation, Maintenance and Improvement",982.5,1065.6,1233.3,0.0,"Economy, Tourism and Transport",old portfolio moves wholly
+Transport,Ferry Services,513.4,573.3,621.4,0.0,"Economy, Tourism and Transport",level2 name
+Transport,Air Services,76.3,74.8,73.1,0.0,"Economy, Tourism and Transport",level2 name
+Transport,TOTAL Transport,3952.4,4053.2,4335.1,0.0,,total row
+"Deputy First Minister, Economy and Gaelic",Digital,133.1,130.4,115.8,0.0,"Economy, Tourism and Transport",level2 name
+"Deputy First Minister, Economy and Gaelic",Employability,104.6,104.6,104.6,0.0,"Economy, Tourism and Transport",level2 name
+"Deputy First Minister, Economy and Gaelic","Enterprise, Trade and Investment",380.6,378.2,353.6,0.0,"Economy, Tourism and Transport",level2 name
+"Deputy First Minister, Economy and Gaelic",Economic and Scientific Advice,17.4,17.4,17.3,0.0,"Economy, Tourism and Transport",level2 name
+"Deputy First Minister, Economy and Gaelic",Organisational Readiness,39.2,29.2,25.0,0.0,"Deputy First Minister, Finance and Local Government",level2 name
+"Deputy First Minister, Economy and Gaelic",Government Business and Constitutional Relations and Elections,50.6,11.2,7.2,0.0,"Deputy First Minister, Finance and Local Government",manual: ABR Level 2 under DFM
+"Deputy First Minister, Economy and Gaelic",Regeneration,35.0,47.0,47.0,0.0,"Economy, Tourism and Transport",level2 name
+"Deputy First Minister, Economy and Gaelic",Scottish National Investment Bank,190.0,190.0,190.0,0.0,"Economy, Tourism and Transport",level2 name
+"Deputy First Minister, Economy and Gaelic",Cities Investment and Strategy,224.5,233.2,162.9,0.0,"Economy, Tourism and Transport",level2 name
+"Deputy First Minister, Economy and Gaelic",Ferguson Marine,23.9,5.9,5.9,0.0,"Economy, Tourism and Transport",level2 name
+"Deputy First Minister, Economy and Gaelic",Tourism and Major Events,58.8,75.6,110.1,0.0,"Economy, Tourism and Transport",level2 name
+"Deputy First Minister, Economy and Gaelic",Gaelic,32.4,32.8,34.8,0.0,"Education, Culture and Gaelic",level2 name
+"Deputy First Minister, Economy and Gaelic","Redress, Relations and Response",72.3,87.4,90.0,0.0,"Deputy First Minister, Finance and Local Government",level2 name
+"Deputy First Minister, Economy and Gaelic",TOTAL DFMEG,1362.3,1342.9,1264.2,0.0,,total row
+Housing,Housing and Building Standards,813.7,841.2,924.0,0.0,Social Justice and Housing,level2 name
+Housing,Cladding Remediation,60.6,85.5,115.0,0.0,Social Justice and Housing,level2 name
+Housing,Scottish Housing Regulator,5.4,5.4,5.4,0.0,(separate body),listed outside portfolios in ABR
+Housing,Energy Efficiency and Decarbonisation,325.6,340.6,325.6,0.0,First Minister,level2 name
+Housing,TOTAL Housing,1205.3,1272.7,1370.0,0.0,,total row
+"Rural Affairs, Land Reform and Islands",Agricultural Support and Related,703.2,671.1,675.6,0.0,Climate Action and Rural Affairs,old portfolio moves wholly
+"Rural Affairs, Land Reform and Islands",Rural Services,56.5,56.3,56.5,0.0,Climate Action and Rural Affairs,level2 name
+"Rural Affairs, Land Reform and Islands",Marine Funding,16.3,14.2,14.3,0.0,Climate Action and Rural Affairs,level2 name
+"Rural Affairs, Land Reform and Islands",Marine,73.6,126.5,126.2,0.0,Climate Action and Rural Affairs,level2 name
+"Rural Affairs, Land Reform and Islands",Islands,7.1,2.1,2.1,0.0,Climate Action and Rural Affairs,level2 name
+"Rural Affairs, Land Reform and Islands",Land Reform,11.3,8.3,7.8,0.0,Climate Action and Rural Affairs,level2 name
+"Rural Affairs, Land Reform and Islands",Scottish Forestry,87.7,94.3,100.3,0.0,Climate Action and Rural Affairs,level2 name
+"Rural Affairs, Land Reform and Islands",Forestry and Land Scotland,17.8,17.8,17.8,0.0,Climate Action and Rural Affairs,level2 name
+"Rural Affairs, Land Reform and Islands",Natural Resources and Peatland,51.3,54.6,56.8,0.0,Climate Action and Rural Affairs,level2 = ABR level3 name
+"Rural Affairs, Land Reform and Islands",Research Analysis and Other Services,86.7,71.7,71.2,0.0,Climate Action and Rural Affairs,old portfolio moves wholly
+"Rural Affairs, Land Reform and Islands",TOTAL RALRI,1111.4,1116.9,1128.7,0.0,,total row
+"Rural Affairs, Land Reform and Islands",TOTAL Fiscal Resource,920.6,918.0,918.0,,,total row
+Climate Action and Energy,Offshore Wind,110.2,110.9,61.7,0.0,First Minister,level2 name
+Climate Action and Energy,Energy Transitions,48.2,42.3,81.6,0.0,First Minister,level2 name
+Climate Action and Energy,Environmental Services,182.5,188.6,197.2,0.0,Climate Action and Rural Affairs,level2 name
+Climate Action and Energy,Environmental Standards Scotland,3.7,4.5,4.6,0.0,(separate body),listed outside portfolios in ABR
+Climate Action and Energy,Domestic Climate Change,37.6,35.2,35.6,0.0,Climate Action and Rural Affairs,level2 name
+Climate Action and Energy,International Climate Change,12.7,12.7,12.1,0.0,Climate Action and Rural Affairs,level2 name
+Climate Action and Energy,Scottish Water,40.8,40.6,40.6,0.0,Climate Action and Rural Affairs,level2 name
+Climate Action and Energy,TOTAL CAE,435.8,434.8,433.4,0.0,,total row
+"Constitution, External Affairs and Culture",Arts and Culture,254.3,301.8,290.2,0.0,"Education, Culture and Gaelic",level2 name
+"Constitution, External Affairs and Culture",External Affairs,34.1,31.9,31.6,0.0,First Minister,level2 name
+"Constitution, External Affairs and Culture",Historic Environment and Architecture,68.8,68.8,68.8,0.0,"Education, Culture and Gaelic",level2 name
+"Constitution, External Affairs and Culture",National Records of Scotland,40.4,43.4,47.3,0.0,(separate body),listed outside portfolios in ABR
+"Constitution, External Affairs and Culture","TOTAL Constitution, External Affairs and Culture",397.5,445.9,437.8,0.0,,total row
+Crown Office and Procurator Fiscal Service,COPFS,248.6,246.8,245.3,0.0,Crown Office and Procurator Fiscal Service,old portfolio moves wholly
+Crown Office and Procurator Fiscal Service,TOTAL COPFS,248.6,246.8,245.3,0.0,,total row
