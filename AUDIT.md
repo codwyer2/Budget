@@ -45,7 +45,12 @@ The Data sheet's Level 1 totals were checked against annex table B.01.
 | 2025-26 total | £63,524.8m | £63,524.8m | 0.0 |
 | 2026-27 total | £68,334.7m | £68,007.4m | **+327.3** |
 
-The 2026-27 difference breaks down as Education and Skills +120.0 (Raising Attainment grant), Housing +92.2 (TMDF), Justice +86.4 (Criminal Justice Social Work), Finance and Local Government +21.2, Transport +8.1 and DFMEG −0.8. These are local government specific grants that appear both in the policy portfolio and in Finance and Local Government's "Specific Resource/Capital Grants". The 2025-26 Data sheet does not have this problem.
+The 2026-27 difference breaks down as Education and Skills +120.0, Justice +86.4, Housing +92.2, Finance and Local Government +21.2, Transport +8.1 and DFMEG −0.8.
+
+- **£298.6m traces exactly to three local government specific grants:** Raising Attainment (£120.0m), Criminal Justice Social Work (£86.4m) and the Transfer of Management of Development Funding (£92.2m). Each is listed in the policy portfolio and also sits within Finance and Local Government's "Specific Resource/Capital Grants" (£370.1m).
+- **The remaining £28.7m** (Finance and Local Government, Transport, DFMEG) is partly the same kind of grant and is not fully traced.
+- **In 2025-26** these grant lines appeared only as memo rows in the portfolio sheets, not in the Data sheet, which is why 2025-26 reconciles.
+- **Scope:** this is a presentation issue in a supporting spreadsheet. The Budget Act, annex table B.01, the Autumn Budget Revision and the annual accounts each count the money once.
 
 **Rule:** reconcile the Data sheet to B.01 by portfolio before using it.
 
