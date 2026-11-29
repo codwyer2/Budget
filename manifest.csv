@@ -48,3 +48,5 @@ financial_year,type,title,url,kind
 2026-27,Spending Review,Scottish Spending Review 2026 (indicative plans to 2028-29),https://www.gov.scot/publications/scottish-spending-review-2026/documents/,page
 reference,Deflators,"HM Treasury GDP deflators at market prices, October 2026 Budget",https://assets.publishing.service.gov.uk/media/6ae32ab0a5c2f99e3a7b82e3/GDP_Deflators_Budget_October_2026_update.xlsx,pdf
 reference,Block grant,"HM Treasury Block Grant Transparency, October 2025 (block grant changes, SR2015 to SR2025)",https://www.gov.uk/government/publications/block-grant-transparency-october-2025,page
+reference,Population,NRS mid-year population estimates time series to mid-2025 (published 14 Jul 2026; mid-2011 to mid-2021 revised after Census 2022),https://nrscotland.gov.uk/media/kmepnkhq/mid-year-population-estimates-time-series-data.xlsx,pdf
+reference,Population,"NRS projected population of Scotland, 2024-based principal projection data tables (published 28 Apr 2026)",https://nrscotland.gov.uk/media/eswpkffv/2024-based-population-projections-principal-projections-data-tables.xlsx,pdf
