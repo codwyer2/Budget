@@ -17,6 +17,7 @@ All documents are stored as files in [`documents/`](documents/), one folder per 
 - `audit/ssr_2026_level2_plans.csv`: Scottish Spending Review 2026 Level 2 plans to 2028-29, mapped to the new portfolios.
 - `reference/real_terms_multipliers_oct2026.csv`: real-terms multiplier matrix (rows: year the data is from; columns: year of prices wanted), HMT GDP deflator October 2026.
 - `reference/gdp_deflator_index_oct2026.csv`: the deflator index behind it (2025-26 = 100), forecast years chained from OBR % changes.
+- `reference/scotland_population_by_fy.csv`: Scotland population at 30 June of each financial year, 1999-00 to 2031-32 (NRS estimates to mid-2025, 2024-based projections after).
 - `documents/download_log.csv` — per-URL outcome of the last run.
 
 ## Coverage
