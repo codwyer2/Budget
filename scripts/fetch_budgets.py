@@ -44,6 +44,22 @@ def download(url: str, dest_dir: Path) -> str:
         content = r.content
     if not content:
         raise RuntimeError("empty response")
+    if content[:15].lower().startswith((b"<!doctype", b"<html")) and urlparse(url).path.lower().endswith(EXT):
+        # Archive or bot-check page: retry through the headless browser, which follows JS redirects.
+        snippet = re.sub(r"\s+", " ", content[:600].decode("utf-8", "replace"))
+        print(f"html-instead-of-file {url}: {snippet}", flush=True)
+        page = browser_ctx().new_page()
+        try:
+            with page.expect_download(timeout=60000) as dl:
+                try:
+                    page.goto(url, timeout=60000)
+                except Exception:
+                    pass
+            content = Path(dl.value.path()).read_bytes()
+        except Exception as e:
+            print(f"browser retry failed {url}: {e}; final={page.url}", flush=True)
+        finally:
+            page.close()
     if content[:15].lower().startswith((b"<!doctype", b"<html")):
         raise RuntimeError("got HTML, not a document")
     if not dest.suffix:
